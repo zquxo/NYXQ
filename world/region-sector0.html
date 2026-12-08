@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="SECTOR-0｜緑とコンクリートが共存する危険な廃都市。Echo Hunter、スカベンジャー、ベースキャンプSHELTER。" name="description"/>
+<title>SECTOR-0 | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="SECTOR-0 | NYXQ"/>
+<meta property="og:description" content="SECTOR-0｜緑とコンクリートが共存する危険な廃都市。Echo Hunter、スカベンジャー、ベースキャンプSHELTER。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/world/region-sector0.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="SECTOR-0 | NYXQ"/>
+<meta name="twitter:description" content="SECTOR-0｜緑とコンクリートが共存する危険な廃都市。Echo Hunter、スカベンジャー、ベースキャンプSHELTER。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/world.css?v=85552bfcc83f" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+</head>
+<body class="" data-page="world">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>SECTOR-0</h1>
+<p>緑とコンクリートが共存する、美しくも危険な廃都市。</p>
+</div>
+</div>
+</div>
+<div class="container region-main sector0-main">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<a href="world-index.html?region=sector0">WORLD</a>
+<span class="sep">/</span>
+<span class="active">SECTOR-0</span>
+</nav>
+</div>
+<div class="world-region-cover reveal sector0-region-cover" style="background-image:url('../assets/images/old-city.webp')">
+<div class="world-region-title">
+<h2>SECTOR-0</h2>
+<p>風に揺れる草木と、旧文明の残骸。静寂の中にEchoが潜む。</p>
+</div>
+</div>
+<div class="archive-meta reveal"><div><span>分類</span><strong>混沌の街</strong></div><div><span>景観</span><strong>緑とコンクリートの廃都市</strong></div><div><span>主な活動</span><strong>Echo Hunter / スカベンジャー</strong></div><div><span>活動拠点</span><strong>SHELTER</strong></div></div>
+<div class="archive-lead reveal"><p>2090年に発生した大災害《Echo Tempest》によって都市機能が崩壊した廃都市。かつて多くの人々が暮らした街には、今も異常変異生物《Echo》が数多く生息している。</p>
+<p><strong>美しい静寂と絶え間ない危険が隣り合う廃都市――それがSECTOR-0である。</strong></p></div>
+<nav aria-label="SECTOR-0の記録内メニュー" class="sector0-section-nav reveal"><a href="#environment">環境</a><a href="#activities">活動・生活</a><a href="#shelter">SHELTER</a><a href="#trade">交易</a></nav>
+
+<div class="archive-chapters"><section class="archive-chapter reveal" id="environment"><div class="archive-chapter-heading"><h2>気候・環境</h2></div><div class="archive-chapter-body"><p>旧文明の集合住宅や高層建築、管理施設、地下通路などが数多く残されている。コンクリート造りの建物には識別番号が刻まれたものも多い。</p><p>災害から10年が経過し、人の手が加えられなくなった場所では植物が繁茂している。</p>
+<p>崩れた建物の隙間から木々が伸び、外壁には蔦が這い、ひび割れた道路や広場には草花が広がっている。</p><p>一部の区域では老朽化や災害による建造物の損壊が進んでおり、探索には危険が伴う。</p></div></section><section class="archive-chapter reveal" id="activities"><div class="archive-chapter-heading"><h2>活動・生活</h2></div><div class="archive-chapter-body"><p>SECTOR-0は一般的な居住都市ではなく、危険区域での活動を目的とする人々が集まる地域である。</p>
+<p>主に活動しているのは、Echoの討伐を生業とするエコーハンターと、旧文明の遺物や資材を回収するスカベンジャーたちである。</p><p>エコーハンターにはVASTRAのRUST JUNCTIONを拠点とする者、SECTOR-0を主な活動拠点とする者、特定の組織に所属しない独立した者などが存在する。</p><p>スカベンジャーたちは廃墟を探索し、機械部品や金属、再利用可能な資材などを回収している。こうして集められた物資は修理や交易に利用され、他地域の暮らしや産業を支える資源となっている。</p><p>Echoを討伐した際には、特殊な生体結晶《NYXITE（ニクサイト）》が採取できることもある。採取できるかどうかは不確実であり、希少な資源として扱われている。</p><p>危険区域では所属や立場の異なる者同士が遭遇することもあり、Echoという共通の脅威を前に、一時的に協力することも珍しくない。</p>
+<p>一方で、一般住民が定住する場所は極めて限られており、多くの活動者は探索と休息を繰り返している。</p><p>現在はSHELTERを中心に、ハンターやスカベンジャーたちが物資や情報を交換し、互いに支え合いながら活動している。</p><p><a class="plain-link" href="../universe/echo-nyxite.html#echo">Echoの記録</a>　<a class="plain-link" href="../universe/echo-nyxite.html#nyxite">NYXITEの記録</a></p></div></section><section class="archive-chapter reveal" id="shelter"><div class="archive-chapter-heading"><h2>SHELTER<span class="shelter-name-ja">シェルター</span></h2></div><div class="archive-chapter-body"><p>SECTOR-0で最も規模の大きいベースキャンプ、通称《SHELTER》。廃都市の一角に築かれた居住・活動拠点であり、危険区域で活動する人々にとって重要な場所となっている。</p><p>VASTRAのRUST JUNCTIONほど大規模ではないものの、小規模な組織によって運営され、一定の生活環境が維持されている。</p><p>RUST JUNCTIONを拠点とするクランから訪れるハンターや、SECTOR-0を拠点とする独立したハンター、廃品回収を生業とするスカベンジャーなど、さまざまな人々が集まっている。</p>
+<p>ここで休息や補給を行い、探索で得た情報を共有して次の活動に備える。</p><p>また、SHELTERは単なる補給拠点ではない。外にはEchoの脅威が存在するものの、拠点の中では食事を取り、会話を交わし、日々の暮らしを営む人々の姿が見られる。</p><p><strong>旧文明の失われた街に築かれた、小さな共同体。それがSHELTERである。</strong></p><p><a class="plain-link" href="shelter.html">SHELTERの施設記録</a></p></div></section><section class="archive-chapter reveal" id="trade"><div class="archive-chapter-heading"><h2>VASTRAとの交易・地域間交通</h2></div><div class="archive-chapter-body"><p>SECTOR-0で回収された機械部品や金属、時折採取されるNYXITEは、他地域との交易に利用されている。RUST JUNCTIONのハンターや運び屋が両地域を行き来する。</p><p>現在、SECTOR-0・VASTRA・金城の3地域は蒸気機関による交通網でつながっている。BELLWORDへの鉄道接続は確認されていない。</p><p><a class="plain-link" href="world-index.html#city-transport-heading">交通網の記録</a></p></div></section></div>
+<section class="archive-chapter reveal region-relations" id="relations">
+<div class="archive-chapter-heading">
+<h2>他地域との関係</h2>
+</div>
+<div class="archive-chapter-body">
+<div class="archive-pair region-relation-grid">
+<div class="region-relation">
+<span class="micro">VASTRA / 工業地帯</span>
+<h3>NYXITEと旧文明の資材</h3>
+<p>RUST JUNCTIONのハンターが遠征する。Echoの討伐、NYXITEの採取、スカベンジャーによる旧文明資材の回収と交易でつながっている。</p>
+<a class="plain-link" href="region-vastra.html">VASTRAを見る</a>
+</div>
+<div class="region-relation">
+<span class="micro">金城（キンジョウ） / 娯楽の街</span>
+<h3>交通網でつながる地域</h3>
+<p>蒸気機関の交通網でつながる地域。金城の旅人や商人も危険区域を訪れることがある。</p>
+<a class="plain-link" href="region-kinjo.html">金城を見る</a>
+</div>
+<div class="region-relation">
+<span class="micro">BELLWORD / 統治の街</span>
+<h3>異なる都市のあり方</h3>
+<p>秩序を重んじるベルワード教会の統治都市とは異なり、SECTOR-0はEchoが生息する廃都市。</p>
+<a class="plain-link" href="region-bellword.html">BELLWORDを見る</a>
+</div>
+</div>
+</div>
+</section>
+<div class="section-head" style="margin-top:38px">
+<div>
+<h2>拠点・施設の記録</h2>
+</div>
+<span class="section-side">地上に残された地域・施設の記録</span>
+</div>
+<!-- メモ：SECTOR-0の拠点一覧。掲載するのはJYBとSHELTERの2施設だけ。 -->
+<div class="location-list reveal">
+  <a class="location-link" href="junk-yard-blues.html"><div><strong>JUNK YARD BLUES</strong><p>旧工業地帯に所在する屋外BARの記録。地上の居住都市とは異なる施設。</p></div><span class="plain-link">施設記録</span></a>
+  <a class="location-link" href="shelter.html"><div><strong>SHELTER</strong><p>Hunterとスカベンジャーが休息・補給・交流を行う、廃都市で最も規模の大きいベースキャンプ。</p></div><span class="plain-link">施設記録</span></a>
+</div>
+<div class="archive-return"><a class="btn small" href="world-index.html?region=sector0">← WORLDへ戻る</a></div>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

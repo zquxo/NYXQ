@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="VASTRA最大の街RUST JUNCTIONの成り立ち、産業、生活と自警団。" name="description"/>
+<title>RUST JUNCTION | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="RUST JUNCTION | NYXQ"/>
+<meta property="og:description" content="VASTRA最大の街RUST JUNCTIONの成り立ち、産業、生活と自警団。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/world/rust-junction.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="RUST JUNCTION | NYXQ"/>
+<meta name="twitter:description" content="VASTRA最大の街RUST JUNCTIONの成り立ち、産業、生活と自警団。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/world.css?v=85552bfcc83f" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+</head>
+<body class="" data-page="world">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>RUST JUNCTION</h1>
+<p>砂漠の廃工場から生まれた、VASTRA最大の街。</p>
+</div>
+</div>
+</div>
+<div class="container region-main">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<a href="world-index.html?region=vastra">WORLD</a>
+<span class="sep">/</span>
+<a href="region-vastra.html">VASTRA</a>
+<span class="sep">/</span>
+<span class="active">RUST JUNCTION</span>
+</nav>
+</div>
+<!-- メモ：RUST JUNCTION専用写真。現在は既存のVASTRA画像を仮使用。rust-junction.webp に好きな写真を上書きするとRJだけ変わる。 -->
+<div class="world-region-cover reveal" style="background-image:url('../assets/images/facilities/rust-junction.webp')">
+<div class="world-region-title">
+<h2>RUST JUNCTION</h2>
+<p>技術と水を求める人々が集まった、工業と商業の中心地。</p>
+</div>
+</div>
+<div class="archive-meta reveal">
+<div><span>REGION</span><strong>VASTRA</strong></div>
+<div><span>ORIGIN</span><strong>廃工場</strong></div>
+<div><span>LEADER</span><strong>リベット</strong></div>
+<div><span>STATUS</span><strong>VASTRA最大の集落</strong></div>
+</div>
+<div class="archive-lead reveal">
+<p>RUST JUNCTION（通称RJ）は、リベットの祖父が所有していた巨大な廃工場を中心に生まれた街。現在はVASTRA最大の集落であり、工業と商業の中心地となっている。</p>
+<p>Echo Tempestの日、工場は火災に見舞われ、祖父も工場の人々も命を落とした。リベットはバッカーや祖父の友人たちとともに、工場の再建に取りかかった。</p>
+</div>
+
+<div class="archive-chapters">
+<section class="archive-chapter reveal" id="infrastructure">
+<div class="archive-chapter-heading"><h2>生活基盤の回復</h2></div>
+<div class="archive-chapter-body">
+<p>リベットは仲間たちと工場の主動力を復旧させ、大型ポンプと浄水設備を開発した。</p>
+<p>工場は安定した電力と精製水を供給する拠点となり、技術や水、仕事を求める人々が集まった。周囲には商売や居住の場が広がっていった。</p>
+</div>
+</section>
+<section class="archive-chapter reveal" id="community">
+<div class="archive-chapter-heading"><h2>街の暮らし</h2></div>
+<div class="archive-chapter-body">
+<p>工場や整備場、資材置き場のほか、市場、飲食店、酒場、住居などが立ち並ぶ。蒸気機関車による物流の拠点でもあり、商人や旅人も行き交う。</p>
+<p>複数のクランが街に拠点を構えているが、住民すべてがクランに所属しているわけではない。RJは特定の職業やクランのための施設ではなく、多くの人々が生活する一つの街である。</p>
+<p>リベットは代表として人々をまとめるが、過去の経歴や出自だけで人を判断せず、現在の行動を重視する。</p>
+<p>毎朝にはスピーカーからリベットによる天気予報とラッキーアイテムの放送が流れる。荒野の気象を読みながら、ブラックジョークを交えて住民を送り出すのがRJの日常だ。</p>
+<p><a class="plain-link" href="../characters/characters-index.html?person=rivet">リベットの人物記録</a></p>
+</div>
+</section>
+<section class="archive-chapter reveal" id="gasket">
+<div class="archive-chapter-heading"><h2>自警団「ガスケット」</h2></div>
+<div class="archive-chapter-body">
+<p>工場の再建に集まった人々から生まれた、RUST JUNCTIONの治安を守る自警団。</p>
+<p>リーダーはバッカー。正式な役職ではないものの、住民からは親しみを込めて「保安官」と呼ばれている。町の方針にはあまり口を出さず、街の揉め事や治安を乱す者に対応する。</p>
+<p><a class="plain-link" href="../characters/characters-index.html?person=backer">バッカーの人物記録</a></p>
+</div>
+</section>
+</div>
+<div class="archive-return"><a class="btn small" href="region-vastra.html">← VASTRAへ戻る</a></div>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

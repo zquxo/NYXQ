@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="NYXQ公式サイト。キャラクターシートを作成し、横長PNGとして保存できます。" name="description"/>
+<title>CHARACTER SHEET | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="CHARACTER SHEET | NYXQ"/>
+<meta property="og:description" content="NYXQ公式サイト。キャラクターシートを作成し、横長PNGとして保存できます。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/create/character-maker.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="CHARACTER SHEET | NYXQ"/>
+<meta name="twitter:description" content="NYXQ公式サイト。キャラクターシートを作成し、横長PNGとして保存できます。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/maker.css?v=3916964f57ec" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+<script defer="" src="../assets/js/character-maker.js?v=36aff7101748"></script>
+</head>
+<body data-page="create">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro maker-intro">
+<div class="container">
+<div>
+<h1>CHARACTER SHEET</h1>
+
+</div>
+</div>
+</div>
+<div class="container maker-wrap">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<span class="active">CHARACTER SHEET</span>
+</nav>
+<a class="plain-link" href="guidelines.html">キャラクター制作ガイドを見る</a>
+</div>
+<section aria-labelledby="blankTemplateTitle" class="maker-blank-download">
+<div>
+<strong id="blankTemplateTitle">手書きで作る人向け — 無記入テンプレート</strong>
+
+</div>
+<div class="maker-blank-actions"><a class="btn" download="NYXQ_無記入キャラクターシート_黒_16x9.png" href="../assets/images/NYXQ_character_sheet_blank_black.png?v=515b45e13c04">無記入PNGを保存 ↓</a><a class="btn ghost" download="NYXQ_無記入キャラクターシート_白_16x9.png" href="../assets/images/NYXQ_character_sheet_blank_white.png?v=987704aeaa72">白背景版 ↓</a></div>
+</section>
+<div class="maker-top-note">
+<p>書き出しは端末内で処理されます。入力した内容や画像がサイトへ送信されることはありません。</p>
+</div>
+<div class="maker-grid maker-grid-wide">
+<section class="maker-editor">
+<div class="maker-section-label"><span>キャラクター情報</span></div>
+
+<form autocomplete="off" id="characterForm">
+
+<fieldset class="maker-theme-picker">
+<legend>キャラクターシートの背景色</legend>
+<div class="maker-theme-options">
+<label class="maker-theme-option"><input type="radio" name="sheetTheme" value="black" checked/><span class="maker-theme-chip maker-theme-chip--black"><span class="maker-theme-swatch" aria-hidden="true"></span>黒</span></label>
+<label class="maker-theme-option"><input type="radio" name="sheetTheme" value="white"/><span class="maker-theme-chip maker-theme-chip--white"><span class="maker-theme-swatch" aria-hidden="true"></span>白</span></label>
+</div>
+<p>選んだ色でプレビューとPNGを作成します。</p>
+</fieldset>
+<div class="maker-fields maker-fields-wide">
+<label class="full">名前（大きく表示）
+                  <input maxlength="36" name="nameJa" placeholder="（レイゼル）" value=""/>
+</label>
+<label class="full">名前（小さく表示）
+                  <input maxlength="42" name="nameEn" placeholder="（REIZEL）" value=""/>
+</label>
+<label>年齢
+                  <input maxlength="24" name="age" placeholder="（18歳）"/>
+</label>
+<label>性別
+                  <input maxlength="24" name="gender" placeholder="（男性）"/>
+</label>
+<label class="full">所属
+                  <input maxlength="60" name="affiliation" placeholder="（特定組織には所属していない）"/>
+</label>
+<label class="full">職業 / 役割
+                  <input maxlength="60" name="role" placeholder="（Echo Hunter（無所属））"/>
+</label>
+<label class="full">種族
+                  <input maxlength="50" name="species" placeholder="（HUMAN｜人間）"/>
+</label>
+<label class="full">ひとこと（キャラクターを一文で紹介）
+                  <textarea maxlength="110" name="tagline" placeholder="（危険な廃都市を故郷と呼ぶ、気さくで頼れる若きEcho Hunter。）" rows="2"></textarea>
+</label>
+<label class="full">備考欄（400文字程度）
+                  <textarea aria-describedby="notesCount" id="characterNotes" maxlength="420" name="notes" placeholder="（SECTOR-0で暮らす若きEcho Hunter。周囲の危険度に応じて拠点を転々とし、Echoの狩猟とNYXITEの採取で生計を立てている。人付き合いや遊びも好きで、ときおりVASTRAへ出かける。両手の義手には特殊な武装はなく、戦闘の強さは本人の経験と技術によるもの。）" rows="10"></textarea>
+<span class="maker-character-count" id="notesCount">0 / 420文字</span>
+</label>
+</div>
+<div class="maker-upload">
+<label class="maker-upload-label" for="portraitInput">キャラクター画像 <span>PNG / JPG / WEBP</span></label>
+<input accept="image/png,image/jpeg,image/webp,image/gif" id="portraitInput" type="file"/>
+<p>立ち絵・写真を選択。端末内でのみ使用されます。指定しない場合は「NO IMAGE」の枠で出力します。</p>
+<button class="maker-text-button" id="removePortrait" type="button">画像を解除する ×</button>
+</div>
+<div class="maker-actions"><button class="btn maker-export" id="downloadSheet" type="button">PNGで保存 <span>↓</span></button><button class="btn maker-reset" id="resetSheet" type="button">入力をリセット</button></div>
+<p aria-live="polite" class="maker-feedback" id="makerFeedback" role="status">プレビューを確認してからPNGで保存してください。</p>
+<p class="maker-share-note" id="makerSharePrompt" hidden>#NYXQ_キャラクターシートでツイートしてください。</p>
+</form>
+<div class="maker-help">
+<p>シートの大きさは1920 × 1080px。名前・基本情報・立ち絵・短い人物紹介・400文字程度の備考を1枚の横長PNGにまとめます。入力内容はブラウザに一時保存されますが、画像は保存されません。</p>
+<p>種族は人間・亜人から設定してください。完全自律型の全身アンドロイドは制作できません。改造人間や義手・義足、ドローンや小型ロボットは設定可能です。<a href="../universe/species.html#robotics">機械と種族の設定 ↗</a></p>
+</div>
+</section>
+<section class="maker-preview-column maker-preview-wide">
+<div class="maker-preview-frame maker-preview-frame-wide">
+<canvas aria-label="キャラクターシートのプレビュー" height="1080" id="sheetPreview" width="1920"></canvas>
+</div>
+</section>
+</div>
+</div>
+</main>
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

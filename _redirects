@@ -1,0 +1,34 @@
+# Obsolete NYXQ pages; canonical pages only
+/world/location.html /world/world-index.html 301
+/world/location /world/world-index.html 301
+/world/region-old.html /world/region-sector0.html 301
+/world/region-old /world/region-sector0.html 301
+/characters/inventor.html /characters/characters-index.html?person=rivet 301
+/characters/inventor /characters/characters-index.html?person=rivet 301
+# V98: 統合・削除したページの転送先
+/world/region-industry.html /world/region-sector0.html 301
+/world/region-industry /world/region-sector0.html 301
+/world/xinlong-hanten.html /world/region-kinjo.html#restaurant 301
+/world/xinlong-hanten /world/region-kinjo.html#restaurant 301
+/world/rail-network.html /world/world-index.html#city-transport-heading 301
+/world/rail-network /world/world-index.html#city-transport-heading 301
+/production/activity.html /production/production-index.html#activity 301
+/production/activity /production/production-index.html#activity 301
+/universe/echo.html /universe/echo-nyxite.html#echo 301
+/universe/echo /universe/echo-nyxite.html#echo 301
+/universe/nyxite.html /universe/echo-nyxite.html#nyxite 301
+/universe/nyxite /universe/echo-nyxite.html#nyxite 301
+
+# V103: 人物の個別ページは一覧へ統合
+/characters/teratera.html /characters/characters-index.html?person=teratera 301
+/characters/teratera /characters/characters-index.html?person=teratera 301
+/characters/reizel.html /characters/characters-index.html?person=reizel 301
+/characters/reizel /characters/characters-index.html?person=reizel 301
+/characters/rivet.html /characters/characters-index.html?person=rivet 301
+/characters/rivet /characters/characters-index.html?person=rivet 301
+/characters/xin-xuan.html /characters/characters-index.html?person=xin 301
+/characters/xin-xuan /characters/characters-index.html?person=xin 301
+/characters/orven.html /characters/characters-index.html?person=orven 301
+/characters/orven /characters/characters-index.html?person=orven 301
+/characters/adam.html /characters/characters-index.html?person=adam 301
+/characters/adam /characters/characters-index.html?person=adam 301

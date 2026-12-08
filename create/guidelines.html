@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="NYXQのキャラクター制作ガイド。種族、能力、所属、公式キャラとの交流。" name="description"/>
+<title>CHARACTER GUIDE | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="CHARACTER GUIDE | NYXQ"/>
+<meta property="og:description" content="NYXQのキャラクター制作ガイド。種族、能力、所属、公式キャラとの交流。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/create/guidelines.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="CHARACTER GUIDE | NYXQ"/>
+<meta name="twitter:description" content="NYXQのキャラクター制作ガイド。種族、能力、所属、公式キャラとの交流。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/guide.css?v=701ddfa0c2f5" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+</head>
+<body class="" data-page="guide">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main centered-story-page" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>CHARACTER GUIDE</h1>
+<p>世界観を共有しながら、あなた自身のキャラクターを制作するために。</p>
+<p class="guide-updated">最終更新日：<time datetime="2026-11-27">2026.11.27</time></p>
+</div>
+</div>
+</div>
+<!-- メモ：共通創作・制作ガイドの本文を中央に揃える。画像は置かない。 -->
+<div class="container story-container is-centered-story">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<span class="active">キャラクター制作ガイド</span>
+</nav>
+</div>
+<div class="guide-quicklinks reveal">
+<a href="character-maker.html">キャラクターシートを作成する ↗</a>
+<a href="creation-guidelines.html">共通創作規約 ↗</a>
+<a href="../universe/species.html">種族設定 ↗</a>
+</div>
+<!-- メモ：目次のリンクと本文のidを合わせる。章を追加したらここにも追加。 -->
+<nav class="chapter-index" aria-label="目次">
+<p class="chapter-index-label">CONTENTS / 目次</p>
+<div class="chapter-index-links">
+<a href="#basics"><span class="chapter-index-number">01</span>基本方針<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#species"><span class="chapter-index-number">02</span>種族・外見<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#technology"><span class="chapter-index-number">03</span>能力・技術<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#background"><span class="chapter-index-number">04</span>経歴・職業・所属<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#official-characters"><span class="chapter-index-number">05</span>公式キャラクターとの関係<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+</div>
+</nav>
+<section class="chapter reveal" id="basics">
+<div class="chapter-side">01</div>
+<div class="chapter-text">
+<h2>基本方針</h2>
+<p>NYXQでは、VRChatでのRPやイラスト、小説などを通じて、共通の世界観の中で創作活動を楽しむことができる。</p>
+<p>外見、性格、職業、生い立ちに厳格な制限はなく、それぞれの個性を尊重する。</p>
+<p>ただし、設定はNYXQの世界観に沿ったものにすること。</p>
+</div>
+</section>
+<section class="chapter reveal" id="species">
+<div class="chapter-side">02</div>
+<div class="chapter-text">
+<h2>種族・外見</h2>
+<p>基本種族は<strong>HUMAN｜人間</strong>と<strong>DEMIHUMAN｜亜人</strong>の2種類。</p>
+<p>亜人の外見は実に多様。獣耳や尻尾を持つ者、全身が獣に近い者、鳥類型、爬虫類型、異形の人型など、その姿に厳格な制限はない。自然起源・人工起源のいずれも選択できる。</p>
+<p>なお、狼だから孤高とは限らず、猫だから気まぐれとも限らない。種族によって性格や社会的立場が決まることはない。</p>
+<p>義手や義足、身体の機械化は可能だが、<strong>全身が機械で構成された完全自律型アンドロイドは制作できない。</strong></p>
+<p>現時点ではその存在が観測されておらず、創作可能な基本種族には含まれない。</p>
+<p>機械に詳しい人間は歓迎するが、人間のように振る舞う機械については、まだ時代が追いついていないようだ。</p>
+<a class="plain-link" href="../universe/species.html">種族設定の詳細</a>
+</div>
+</section>
+<section class="chapter reveal" id="technology">
+<div class="chapter-side">03</div>
+<div class="chapter-text">
+<h2>能力・技術</h2>
+<p>文明水準は現代に近く、AIや自律機械の技術がやや発展している。<strong>魔法は存在しない。</strong></p>
+<p>手のひらから炎を出したいのであれば、それなりの装置と燃料を用意する必要がある。</p>
+<p>特殊な身体能力には、生物学や旧文明の技術など、世界観に沿った説明が必要となる。</p>
+<p>旧文明の技術を利用した装備や身体改造は可能。</p>
+<p>改造人間や義手・義足、ドローンや小型ロボットも存在する。</p>
+<p>ただし、全身が機械で構成された完全自律型アンドロイドは、少なくともまだ観測されておらず、参加者キャラクターとして制作することはできない。</p>
+<p>世界観を逸脱した過度な能力や装備、不死身や無敵など、他の参加者との交流を著しく制限する設定は認められない。</p>
+<p>文明が一度滅びた世界ではあるが、残念ながら無敵になる方法も、都合よく生き返る技術も発見されていない。</p>
+</div>
+</section>
+<section class="chapter reveal" id="background">
+<div class="chapter-side">04</div>
+<div class="chapter-text">
+<h2>経歴・職業・所属</h2>
+<p>研究者、情報屋、便利屋、商人、傭兵、医療従事者など、出身地、職業、経歴も自由に設定できる。</p>
+<p>文明が滅びても、仕事がなくなるわけではない。むしろ、壊れたものが多い分、仕事には困らないかもしれない。</p>
+<p>大規模な組織や軍事勢力の最高権力者、地域全体の統治者、世界史を左右した人物、他の参加者へ一方的な権限を行使できる立場は原則として認められない。</p>
+<p>既存の公式組織への所属を希望する場合は、その組織の設定・参加条件に従うこと。</p>
+</div>
+</section>
+<section class="chapter reveal" id="official-characters">
+<div class="chapter-side">05</div>
+<div class="chapter-text">
+<h2>公式キャラクターとの関係</h2>
+<p>公式キャラクターの存在を知っている、噂を耳にしたことがある、彼らの活動に影響を受けたなどの設定は自由。</p>
+<p>ただし、血縁関係、恋愛関係、師弟関係、親友など、公式キャラクターとの個人的な関係を一方的に設定することはご遠慮ください。</p>
+<p>また、公式キャラクターの経歴や思想、行動に大きな影響を与えたという設定も同様とする。</p>
+<p>もちろん、交流やRPを通じて新たな関係を築いていくことは大歓迎。これから出会い、関係を深めていくことも、この世界で暮らす楽しみの一つである。</p>
+</div>
+</section>
+<!-- メモ：最後まで読んだら、ここからシート作成や規約へ進める。上部と同じリンクデザインを使用。 -->
+<nav class="guide-quicklinks guide-end-links" aria-label="次に進む">
+<a href="character-maker.html">キャラクターシートを作成する ↗</a>
+<a href="creation-guidelines.html">共通創作規約を読む ↗</a>
+</nav>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

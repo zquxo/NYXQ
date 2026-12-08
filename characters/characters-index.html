@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="NYXQ公式サイト。2100年、失われた文明の残骸を生きる人々の世界。" name="description"/>
+<title>CHARACTERS | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="CHARACTERS | NYXQ"/>
+<meta property="og:description" content="NYXQ公式サイト。2100年、失われた文明の残骸を生きる人々の世界。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/characters/characters-index.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="CHARACTERS | NYXQ"/>
+<meta name="twitter:description" content="NYXQ公式サイト。2100年、失われた文明の残骸を生きる人々の世界。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/characters.css?v=1c6f23697c97" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+<!-- メモ：このページだけで使う処理。他のページでは読み込まない。 -->
+<script defer src="../assets/js/roster.js?v=e81dc55e19b7"></script>
+</head>
+<body class="" data-page="characters">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>CHARACTERS</h1>
+<p>この世界を生きる人物たちの記録。</p>
+</div>
+</div>
+</div>
+<div class="container character-main" data-active-person="teratera">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<span class="active">CHARACTERS</span>
+</nav>
+</div>
+<div aria-label="公開キャラクター7人から選択" class="roster-rail reveal" data-roster="">
+<!-- メモ：人物選択バーはここから自動生成。中は手で編集しない。 -->
+<button aria-label="TERATERAの選択" aria-pressed="true" class="roster-card selected" data-person="teratera" type="button"><span class="roster-num">01</span><img alt="" class="roster-portrait" decoding="async" loading="lazy" src="../assets/images/portraits/thumbnails/teratera.webp?v=6fe8411a9e23"/><span class="roster-name">テラテラ</span></button>
+<button aria-label="レイゼルの選択" aria-pressed="false" class="roster-card" data-person="reizel" type="button"><span class="roster-num">02</span><img alt="" class="roster-portrait" decoding="async" loading="lazy" src="../assets/images/portraits/thumbnails/reizel.webp?v=756f3718e718"/><span class="roster-name">レイゼル</span></button>
+<button aria-label="リベットの選択" aria-pressed="false" class="roster-card" data-person="rivet" type="button"><span class="roster-num">03</span><img alt="" class="roster-portrait" decoding="async" loading="lazy" src="../assets/images/portraits/thumbnails/rivet.webp?v=9025ace3a80d"/><span class="roster-name">リベット</span></button>
+<button aria-label="バッカーの選択" aria-pressed="false" class="roster-card" data-person="backer" type="button"><span class="roster-num">04</span><img alt="" class="roster-portrait" decoding="async" loading="lazy" src="../assets/images/portraits/thumbnails/backer.webp?v=794212ca023e"/><span class="roster-name">バッカー</span></button>
+<button aria-label="鑫 萱（シン・シュエン）の選択" aria-pressed="false" class="roster-card" data-person="xin" type="button"><span class="roster-num">05</span><img alt="" class="roster-portrait" decoding="async" loading="lazy" src="../assets/images/portraits/thumbnails/xin.webp?v=a4c636113e58"/><span class="roster-name">鑫 萱</span></button>
+<button aria-label="オルヴェンの選択" aria-pressed="false" class="roster-card" data-person="orven" type="button"><span class="roster-num">06</span><img alt="" class="roster-portrait" decoding="async" loading="lazy" src="../assets/images/portraits/thumbnails/orven.webp?v=4758ad3c2c92"/><span class="roster-name">オルヴェン</span></button>
+<button aria-label="エイダムの選択" aria-pressed="false" class="roster-card" data-person="adam" type="button"><span class="roster-num">07</span><img alt="" class="roster-portrait" decoding="async" loading="lazy" src="../assets/images/portraits/thumbnails/adam.webp?v=f7981d2c9c3f"/><span class="roster-name">エイダム</span></button>
+<!-- メモ：人物選択バーの自動生成ここまで。 -->
+</div>
+<!-- メモ：スマホでは人物バーが横に続くときだけ案内を表示。カード数が増えても自動対応する。 -->
+<p class="roster-scroll-guide" aria-label="人物選択バーは左右にスワイプできます">
+<span>← 左右にスワイプ →</span>
+<span aria-hidden="true" class="roster-scroll-track"><span class="roster-scroll-thumb"></span></span>
+</p>
+
+<section aria-label="選択中のキャラクター" class="roster-main reveal">
+<figure class="roster-visual">
+<img alt="テラテラのキャラクター画像" class="portrait-large" data-person-image="" decoding="async" fetchpriority="high" src="../assets/images/portraits/teratera.webp?v=a7e40e473ea4"/>
+<div aria-hidden="true" class="portrait-edge"></div>
+<figcaption class="roster-photo-caption">
+
+<span data-person-index="">01 / 07</span>
+</figcaption>
+</figure>
+<div class="roster-profile">
+<div aria-live="polite" class="roster-identity">
+<h2 data-person-jp="">テラテラ</h2>
+<div class="person-name-en" data-person-name="">TERATERA</div>
+<p class="roster-summary" data-person-summary="">各地を渡り歩く神出鬼没の情報屋。「悪魔の子」という異名を持ち、普段は人目を避けて生活している。無愛想で他人を寄せ付けない一方、子供や動物には優しい。父親の遺した支援ドローン「テラ」と行動を共にし、Echo Tempestの真相を追っている。</p>
+</div>
+<section aria-label="人物情報" class="roster-data">
+<h3 class="roster-data-head">人物情報</h3>
+<dl class="roster-data-body">
+<div class="spec"><dt>AGE</dt><dd data-person-age="">15</dd></div>
+<div class="spec"><dt>ROLE</dt><dd data-person-role="">情報屋 / 放浪者</dd></div>
+<!-- メモ：人物一覧では現在暮らす地域を「居住地」として表示。出身地とは別なので混同しない。 -->
+<div class="spec"><dt>RESIDENCE</dt><dd data-person-residence="">記録なし</dd></div>
+</dl>
+</section>
+</div>
+</section>
+<!-- メモ：JSが読み込めない場合も人物情報を読めるよう、一覧を自動生成する。 -->
+<div class="roster-fallback">
+<!-- __ROSTER_FALLBACK_START__ -->
+<article><img alt="テラテラのキャラクター画像" loading="lazy" src="../assets/images/portraits/teratera.webp?v=a7e40e473ea4"/><div><h2>テラテラ</h2><p>TERATERA</p><p>各地を渡り歩く神出鬼没の情報屋。「悪魔の子」という異名を持ち、普段は人目を避けて生活している。無愛想で他人を寄せ付けない一方、子供や動物には優しい。父親の遺した支援ドローン「テラ」と行動を共にし、Echo Tempestの真相を追っている。</p><dl><div><dt>年齢</dt><dd>15</dd></div><div><dt>役職</dt><dd>情報屋 / 放浪者</dd></div><div><dt>居住地</dt><dd>記録なし</dd></div></dl></div></article>
+<article><img alt="レイゼルのキャラクター画像" loading="lazy" src="../assets/images/portraits/reizel.webp?v=b514898ee24b"/><div><h2>レイゼル</h2><p>REIZEL</p><p>旧文明の面影が残る廃都市、SECTOR-0を拠点に活動するEcho Hunter。Echo Tempestによって幼少期の記憶を失っており、両腕には機械式の義手を持つ。失われた過去を追い求めることはせず、荒廃した世界を自由気ままに生きている。趣味は旧文明の雑貨を集めること。</p><dl><div><dt>年齢</dt><dd>18</dd></div><div><dt>役職</dt><dd>Echo Hunter（無所属）</dd></div><div><dt>居住地</dt><dd>SECTOR-0</dd></div></dl></div></article>
+<article><img alt="リベットのキャラクター画像" loading="lazy" src="../assets/images/portraits/rivet.webp?v=549b38714c84"/><div><h2>リベット</h2><p>RIVET</p><p>RUST JUNCTIONを率いる発明家。仲間と共に祖父の工場を再建し、荒野に新たな居場所を築いた。</p><dl><div><dt>年齢</dt><dd>非公開</dd></div><div><dt>役職</dt><dd>発明家 / RUST JUNCTION代表</dd></div><div><dt>居住地</dt><dd>RUST JUNCTION</dd></div></dl></div></article>
+<article><img alt="バッカーのキャラクター画像" loading="lazy" src="../assets/images/portraits/backer.webp?v=9ddb3ed39905"/><div><h2>バッカー</h2><p>BACKER</p><p>RUST JUNCTIONの治安を守る自警団「ガスケット」のリーダー。住民からは「保安官」と呼ばれる。リベットの父の親友であり、彼女を幼い頃から支えてきた。左腕にはリベットが作った旧世代の義手を持つ。</p><dl><div><dt>年齢</dt><dd>50代</dd></div><div><dt>役職</dt><dd>自警団「ガスケット」リーダー</dd></div><div><dt>居住地</dt><dd>RUST JUNCTION</dd></div></dl></div></article>
+<article><img alt="鑫 萱のキャラクター画像" loading="lazy" src="../assets/images/portraits/xin-xuan.webp?v=dbc91290f597"/><div><h2>鑫 萱</h2><p>Xin Xuan</p><p>金城を実質的に統治する鑫龍会の会頭。料理人として親しみやすい顔を持ちながら、組織を守るために冷徹な判断を下すこともある。</p><dl><div><dt>年齢</dt><dd>記録なし</dd></div><div><dt>役職</dt><dd>鑫龍会会頭 / 料理人</dd></div><div><dt>居住地</dt><dd>金城</dd></div></dl></div></article>
+<article><img alt="オルヴェンのキャラクター画像" loading="lazy" src="../assets/images/portraits/orven.webp?v=c7226b583a70"/><div><h2>オルヴェン</h2><p>ORVEN</p><p>ベルワード教会を率いる最高指導者。救済と秩序を掲げ、地域の再統一を目指している。</p><dl><div><dt>年齢</dt><dd>40代</dd></div><div><dt>役職</dt><dd>ベルワード教会 / 最高指導者</dd></div><div><dt>居住地</dt><dd>BELLWORD</dd></div></dl></div></article>
+<article><img alt="エイダムのキャラクター画像" loading="lazy" src="../assets/images/portraits/adam.webp?v=b0c3a44587cf"/><div><h2>エイダム</h2><p>ADAM</p><p>ベルワード教会でオルヴェンの護衛と補佐を務める青年。双子の姉イヴァを支えるしっかり者だが、外の世界をほとんど知らない。</p><dl><div><dt>年齢</dt><dd>19歳（23歳と自称）</dd></div><div><dt>役職</dt><dd>ベルワード教会 / オルヴェンの護衛・補佐</dd></div><div><dt>居住地</dt><dd>BELLWORD</dd></div></dl></div></article>
+<!-- __ROSTER_FALLBACK_END__ -->
+</div>
+</div>
+</main>
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="BELLWORD｜ベルワード教会が統治する街。救済と秩序の教義、オルヴェン、教会の歴史と組織。" name="description"/>
+<title>BELLWORD / ベルワード | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="BELLWORD / ベルワード | NYXQ"/>
+<meta property="og:description" content="BELLWORD｜ベルワード教会が統治する街。救済と秩序の教義、オルヴェン、教会の歴史と組織。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/world/region-bellword.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="BELLWORD / ベルワード | NYXQ"/>
+<meta name="twitter:description" content="BELLWORD｜ベルワード教会が統治する街。救済と秩序の教義、オルヴェン、教会の歴史と組織。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/world.css?v=85552bfcc83f" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+</head>
+<body class="" data-page="world">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>BELLWORD</h1>
+<p>救済と秩序を掲げる、ベルワード教会の統治都市。</p>
+</div>
+</div>
+</div>
+<div class="container region-main">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<a href="world-index.html?region=bellword">WORLD</a>
+<span class="sep">/</span>
+<span class="active">BELLWORD</span>
+</nav>
+</div>
+<div class="world-region-cover reveal bellword-region-cover">
+<div class="world-region-title">
+<h2>BELLWORD</h2>
+<p>崩れた聖堂と鐘楼。救済と統治が重なり合う街。</p>
+</div>
+</div>
+<div class="archive-meta reveal"><div><span>分類</span><strong>統治の街</strong></div><div><span>統治組織</span><strong>ベルワード教会</strong></div><div><span>最高指導者</span><strong>オルヴェン</strong></div><div><span>基本理念</span><strong>救済と秩序</strong></div></div>
+<div class="archive-lead reveal"><p>BELLWORD（ベルワード）は、<strong>ベルワード教会</strong>が救済と秩序を掲げて統治する都市。信仰と統治が、人々の暮らしに深く関わっている。</p></div>
+<!-- メモ：目次のリンクと本文のidを合わせる。章を追加したらここにも追加。 -->
+<nav class="chapter-index" aria-label="目次">
+<p class="chapter-index-label">CONTENTS / 目次</p>
+<div class="chapter-index-links">
+<a href="#cityscape"><span class="chapter-index-number">01</span>地域概要と景観<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#origin"><span class="chapter-index-number">02</span>ベルワード教会の起源<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#history"><span class="chapter-index-number">03</span>教会の歴史<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#doctrine"><span class="chapter-index-number">04</span>教義と変化<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#governance"><span class="chapter-index-number">05</span>住民の生活制度<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#organization"><span class="chapter-index-number">06</span>教会の組織制度<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#factions"><span class="chapter-index-number">07</span>教会内部の思想<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#essence"><span class="chapter-index-number">08</span>ベルワード教会の本質<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+<a href="#relations"><span class="chapter-index-number">09</span>他地域との関係<span aria-hidden="true" class="chapter-index-arrow">↗</span></a>
+</div>
+</nav>
+<div class="archive-chapters"><section class="archive-chapter reveal" id="cityscape"><div class="archive-chapter-heading"><h2>地域概要と景観</h2></div><div class="archive-chapter-body"><p>旧文明のゴシック建築が残る街。崩れた聖堂や鐘楼、黒ずんだ石造建築が立ち並び、荘厳さと荒廃が共存している。</p><p>朽ちかけた建物の一部は補修され、住居や教会施設として利用されている。</p></div></section><section class="archive-chapter reveal" id="origin"><div class="archive-chapter-heading"><h2>ベルワード教会の起源</h2></div><div class="archive-chapter-body"><p>国家機能の衰退によって生活基盤を失った人々を救済するため、旧文明末期に生まれた宗教団体。</p><p>当初は古い聖堂を拠点に、食料・医薬品の配布、負傷者の救護、住居の提供などを行っていた。</p>
+<p>信仰と相互扶助を重視し、他地域を支配する政治的野心は持っていなかった。</p></div></section><section class="archive-chapter reveal" id="history"><div class="archive-chapter-heading"><h2>教会の歴史</h2></div><div class="archive-chapter-body"><div class="archive-years"><div><time>災害前</time><p>ベルワード教会が救済団体として創設される。</p></div><div><time>2090</time><p>Echo Tempest発生。救済活動が危機に陥り、オルヴェンが運営の立て直しに関与。</p></div><div><time>災害後</time><p>オルヴェンが最高指導者に就任。</p></div><div><time>復興期</time><p>BELLWORDの統治組織として活動し、他地域統一を進める。</p></div><div><time>2100</time><p>救済と秩序を掲げた統治が続く。他地域の統一は実現していない。</p></div></div></div></section><section class="archive-chapter reveal" id="doctrine"><div class="archive-chapter-heading"><h2>教義と変化</h2></div><div class="archive-chapter-body"><p><strong>「鐘の届く場所に、見捨てられる者があってはならない。」</strong></p><p>教会の原点は、困窮する人々を救い、互いに支え合うこと。しかしオルヴェンの就任後、その解釈は変化していった。</p><p>誰も見捨てないために住民を把握する。資源を平等に分配するために物資を管理する。安全を守るために規律を徹底する。</p><p>こうして救済のための制度が、徐々に人々を支配する仕組みへと変化していった。</p></div></section><section class="archive-chapter reveal" id="governance"><div class="archive-chapter-heading"><h2>住民の生活制度</h2></div><div class="archive-chapter-body"><p>BELLWORDの住民すべてが教会員というわけではない。一般住民も商売や仕事を営み、家族と生活している。</p><p>教会は行政、治安維持、生活支援を担い、配給、医療、居住などの管理を通じて人々の暮らしに関わる。</p></div></section><section class="archive-chapter reveal" id="organization"><div class="archive-chapter-heading"><h2>教会の組織制度</h2></div><div class="archive-chapter-body"><p>ベルワード教会は宗教団体と行政機関が一体化した組織である。</p><div class="archive-pair region-relation-grid">
+<div class="region-relation"><h3>最高指導者 — オルヴェン</h3><p>教会の方針と統治計画に関する最終決定権を持つ。</p></div>
+<div class="region-relation"><h3>中央評議会</h3><p>教会の運営、政策、資源配分などを調整する。</p></div>
+<div class="region-relation"><h3>行政局</h3><p>配給、医療、福祉、住民登録、居住管理、公共施設を担当。</p></div>
+<div class="region-relation"><h3>保安局</h3><p>治安維持、警備、巡回、反教会活動の取り締まりを担当。</p></div>
+<div class="region-relation"><h3>宗務局</h3><p>教義、礼拝、宗教儀式、信徒活動を担当。</p></div>
+<div class="region-relation"><h3>外務局</h3><p>他地域との交渉、交易、情報収集を担当。</p></div>
+</div></div></section><section class="archive-chapter reveal" id="factions"><div class="archive-chapter-heading"><h2>教会内部の思想</h2></div><div class="archive-chapter-body"><p>ベルワード教会は、必ずしも一枚岩ではない。</p><div class="archive-pair region-relation-grid">
+<div class="region-relation"><h3>救済を重視する者</h3><p>旧来の教義を守り、人々の救済を第一に考える。</p></div>
+<div class="region-relation"><h3>統治を支持する者</h3><p>強い秩序が平和をもたらすと考え、オルヴェンの思想に賛同する。</p></div>
+<div class="region-relation"><h3>生活のために所属する者</h3><p>信仰や政治思想よりも、仕事や安定した生活を重視する。</p></div>
+</div></div></section><section class="archive-chapter reveal" id="essence"><div class="archive-chapter-heading"><h2>ベルワード教会の本質</h2></div><div class="archive-chapter-body"><p>教会によって食料を得られる人々がいる。教会の警備によって安全に暮らせる住民がいる。教会の医療によって救われる命がある。</p><p>しかし、その秩序に従わない者の自由は制限される。教会にとっては救済であっても、他者にとっては支配となる。</p><p><strong>ベルワード教会は、悪であり、正義でもある。</strong></p></div></section><section class="archive-chapter reveal" id="relations"><div class="archive-chapter-heading"><h2>他地域との関係</h2></div><div class="archive-chapter-body"><p>ベルワード教会は自地域の統治にとどまらず、他地域への影響力の拡大を進めている。2100年現在、地域の再統一は実現していない。</p><p><strong>SECTOR-0：</strong>Echoが生息する廃都市。統一された管理体制を持たず、教会の秩序思想とは対照的。</p><p><strong>VASTRA：</strong>独自の工業技術と産業基盤を持つ地域。蒸気機関などの技術力は教会にとっても重要な存在。</p><p><strong>金城：</strong>娯楽と消費を中心に栄える都市。限られた資源を享楽に費やす在り方は、救済と復興を重視する教会の理念と相容れない。</p><p><a class="plain-link" href="region-sector0.html">SECTOR-0</a>　<a class="plain-link" href="region-vastra.html">VASTRA</a>　<a class="plain-link" href="region-kinjo.html">金城</a></p></div></section></div>
+
+<div class="archive-return"><a class="btn small" href="world-index.html?region=bellword">← WORLDへ戻る</a></div>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

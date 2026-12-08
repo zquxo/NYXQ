@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="VASTRA｜砂塵と鉄の荒野に広がる工業地帯。各地の集落、RUST JUNCTION、クラン、蒸気機関車。" name="description"/>
+<title>VASTRA | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="VASTRA | NYXQ"/>
+<meta property="og:description" content="VASTRA｜砂塵と鉄の荒野に広がる工業地帯。各地の集落、RUST JUNCTION、クラン、蒸気機関車。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/world/region-vastra.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="VASTRA | NYXQ"/>
+<meta name="twitter:description" content="VASTRA｜砂塵と鉄の荒野に広がる工業地帯。各地の集落、RUST JUNCTION、クラン、蒸気機関車。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/world.css?v=85552bfcc83f" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+</head>
+<body class="" data-page="world">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>VASTRA</h1>
+<p>砂と鉄、人々の意地が築いた荒野の工業地帯。</p>
+</div>
+</div>
+</div>
+<div class="container region-main">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<a href="world-index.html?region=vastra">WORLD</a>
+<span class="sep">/</span>
+<span class="active">VASTRA</span>
+</nav>
+</div>
+<div class="world-region-cover reveal" style="background-image:url('../assets/images/vastra.webp')">
+<div class="world-region-title">
+<h2>VASTRA</h2>
+<p>砂塵と鉄の匂いが漂う荒野。人々とクランが築く工業地帯。</p>
+</div>
+</div>
+<div class="archive-meta reveal"><div><span>分類</span><strong>工業地帯</strong></div><div><span>中心拠点</span><strong>RUST JUNCTION</strong></div><div><span>組織</span><strong>多様なクラン</strong></div><div><span>主な産業</span><strong>工業 / 交易 / ハンター</strong></div></div>
+<div class="archive-lead reveal">
+<p>砂塵と鉄の匂いが漂う、果てしなき荒野。</p>
+<p>乾いた大地には旧文明の廃工場や錆びた機械が遺され、かつての繁栄を物語っている。</p>
+<p>水も資源も乏しいこの地で、人々は廃材を集め、機械を修復し、過去の技術を受け継ぎながら生きてきた。</p>
+<p>やがて工業を中心に発展したこの地には、腕利きの職人や商人、荒くれ者に加え、危険区域で「Echo」を狩るエコーハンターたちが集まるようになった。</p>
+<p>VASTRAには大小さまざまな集落が点在しており、その中でも最も大きな集落が「RUST JUNCTION（通称RJ）」である。工業を中心に商業や物流、飲食業なども発展しており、多種多様な人々が生活を営んでいる。</p>
+<p>また、この地域には「クラン」と呼ばれる集団が数多く存在する。活動目的や規模はそれぞれ異なり、RUST JUNCTION内にも複数のクランが拠点を構えている。</p>
+<p>鉄を打つ音と機械の唸り、そして酒場に響く笑い声。</p>
+<p><strong>砂と鉄、人々の意地が築いた荒野の工業地帯――それが「VASTRA」である。</strong></p>
+</div>
+
+<div class="archive-chapters">
+<section class="archive-chapter reveal" id="environment">
+<div class="archive-chapter-heading"><h2>気候・環境</h2></div>
+<div class="archive-chapter-body">
+<p>年間を通して降水量が少なく、水は貴重な資源。</p>
+<p>定期的に砂嵐が発生し、移動や物資の運搬が困難になることもある。</p>
+<p>各地には旧文明の廃墟や放棄された工業施設が残されており、そこから使える機械や資材を回収する者も多い。</p>
+</div>
+</section>
+<section class="archive-chapter reveal" id="industry">
+<div class="archive-chapter-heading"><h2>産業・生活</h2></div>
+<div class="archive-chapter-body">
+<p>VASTRAの暮らしを支えているのは、旧文明から受け継がれた技術と、それを扱う職人たちの腕である。</p>
+<p>機械の製造や修理、金属加工、廃材の回収などが盛んに行われており、使えるものは何度でも修理し、役目を終えた部品さえ新たな資材として再利用する。資源の乏しいこの土地では、無駄なく使い続けることが生きる知恵となっている。</p>
+<p>工業の発展とともに物流や交易も盛んになり、蒸気機関車による地域間輸送が人々の暮らしを支えている。市場には各地から物資が運び込まれ、商人や運び屋、職人たちが日々忙しく行き交う。</p>
+<p>また、VASTRAではEchoの討伐や危険区域での物資回収、護衛などを生業とするハンターたちも数多く活動している。</p>
+<p>職人たちはハンターの装備を製作・整備し、ハンターたちは危険な土地から資材や情報を持ち帰る。互いの技術と経験を必要とする関係が、この地域の産業を支えている。</p>
+<p>その一方で、住民のすべてが職人やハンターというわけではない。商売を営む者、酒場で働く者、荒野を旅する者など、その生き方は実にさまざまだ。</p>
+</div>
+</section>
+<section class="archive-chapter reveal" id="clans">
+<div class="archive-chapter-heading"><h2>クラン</h2></div>
+<div class="archive-chapter-body">
+<p>VASTRAには、共通の目的や利害関係を持つ人々によって結成された「クラン」と呼ばれる集団が数多く存在する。</p>
+<p>機械の製造や修理を行う職人集団、Echoの討伐や物資回収を行うハンター集団、交易を行う商人集団など、その活動内容は多岐にわたる。</p>
+<p>規模や内部の規則、運営方針はクランによって異なり、必ずしも特定の職業によって構成されているわけではない。</p>
+<p>各地の集落にはさまざまなクランが存在し、互いに協力したり、時には利害の対立から衝突したりすることもある。</p>
+<p>また、クランへの所属は必須ではなく、どのクランにも属さず個人で活動する者も多い。</p>
+</div>
+</section>
+<section class="archive-chapter reveal" id="junction">
+<div class="archive-chapter-heading"><h2>RUST JUNCTION｜ラストジャンクション</h2></div>
+<div class="archive-chapter-body">
+<p>通称「RJ」。</p>
+<p>VASTRAに存在する集落の中で最も規模が大きく、この地域における工業と商業の中心地である。</p>
+<p>工場や整備場、資材置き場が立ち並ぶ一方、市場や飲食店、酒場、住居なども数多く存在し、さまざまな職業の人々が暮らしている。</p>
+<p>蒸気機関車による地域間輸送の拠点でもあり、他地域から訪れる商人や旅人の姿も珍しくない。</p>
+<p>集落内には複数のクランが拠点を構えており、それぞれが独自の活動を行っている。</p>
+<p>RUST JUNCTIONは特定の職業やクランのための施設ではなく、多くの人々が集まり、働き、生活する一つの街である。</p>
+<p><a class="plain-link" href="rust-junction.html">RUST JUNCTIONを詳しく見る</a></p>
+</div>
+</section>
+<section class="archive-chapter reveal" id="society"><div class="archive-chapter-heading"><h2>治安と社会</h2></div><div class="archive-chapter-body"><p>VASTRAには地域全体を統治する国家や統一された警察組織はない。RUST JUNCTIONは有力な拠点だが、各地には独立した集落、組織、生活圏もある。</p><p>治安は地域によって異なり、比較的安全な街区もあれば、略奪や犯罪の危険がある荒野も存在する。荒くれ者もいるが、争いを避けて商売や技術で暮らす者もいる。</p></div></section><section class="archive-chapter reveal" id="steam"><div class="archive-chapter-heading"><h2>蒸気機関車と交易</h2></div><div class="archive-chapter-body"><p>災害後、リベットが蒸気機関車を製作。現在はVASTRA・SECTOR-0・金城をつなぐ交通網で人と物資が運ばれている。</p><p>SECTOR-0で回収された機械部品や、Echoからまれに採取されるNYXITEも交易に利用されている。</p><p><a class="plain-link" href="world-index.html#city-transport-heading">地域間交通網</a></p></div></section><section class="archive-chapter reveal region-relations" id="relations"><div class="archive-chapter-heading"><h2>他地域との関係</h2></div><div class="archive-chapter-body">
+<div class="archive-pair region-relation-grid">
+<div class="region-relation"><h3>SECTOR-0</h3><p>RUST JUNCTIONのハンターがEchoの討伐に遠征し、NYXITEや旧文明の資材の交易によってつながっている。</p><a class="plain-link" href="region-sector0.html">SECTOR-0を見る</a></div>
+<div class="region-relation"><h3>金城</h3><p>蒸気機関の交通網でつながり、人々や物資が往来する歓楽都市。</p><a class="plain-link" href="region-kinjo.html">金城を見る</a></div>
+<div class="region-relation"><h3>BELLWORD</h3><p>救済と秩序を掲げるベルワード教会の統治都市。VASTRAとは異なる社会のあり方を持つ。</p><a class="plain-link" href="region-bellword.html">BELLWORDを見る</a></div>
+</div></div></section></div>
+<div class="archive-linkband reveal">
+<h2>RUST JUNCTION</h2>
+<p>廃工場から生まれた、産業と生活の中心。</p>
+<a class="btn arrow" href="rust-junction.html">街の記録を見る</a>
+</div>
+<div class="archive-return"><a class="btn small" href="world-index.html?region=vastra">← WORLDへ戻る</a></div>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

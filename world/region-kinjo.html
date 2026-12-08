@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="金城（キンジョウ）｜複雑に入り組んだ歓楽都市。鑫龍会、鑫 萱、鑫龍飯店、料理と娯楽の街。" name="description"/>
+<title>金城 | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="金城 | NYXQ"/>
+<meta property="og:description" content="金城（キンジョウ）｜複雑に入り組んだ歓楽都市。鑫龍会、鑫 萱、鑫龍飯店、料理と娯楽の街。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/world/region-kinjo.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="金城 | NYXQ"/>
+<meta name="twitter:description" content="金城（キンジョウ）｜複雑に入り組んだ歓楽都市。鑫龍会、鑫 萱、鑫龍飯店、料理と娯楽の街。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/world.css?v=85552bfcc83f" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+</head>
+<body class="" data-page="world">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>金城（キンジョウ）</h1>
+<p>幾重にも重なる建築物と、昼夜の賑わいが続く歓楽都市。</p>
+</div>
+</div>
+</div>
+<div class="container region-main">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<a href="world-index.html?region=kinjo">WORLD</a>
+<span class="sep">/</span>
+<span class="active">金城（キンジョウ）</span>
+</nav>
+</div>
+<div class="world-region-cover reveal" style="background-image:url('../assets/images/outpost.webp')">
+<div class="world-region-title">
+<h2>金城（キンジョウ）</h2>
+<p>密集する建物、入り組んだ路地、料理の香りと喧騒。</p>
+</div>
+</div>
+<div class="archive-meta reveal"><div><span>分類</span><strong>娯楽の街</strong></div><div><span>統治勢力</span><strong>鑫龍会</strong></div><div><span>会頭</span><strong>鑫 萱</strong></div><div><span>名物</span><strong>麻婆豆腐 / 火鍋</strong></div></div>
+<div class="archive-lead reveal"><p>商人や料理人、旅人、娯楽を求める者たちが集う歓楽都市。マフィア《鑫龍会（しんりゅうかい）》の影響下で、金城独自の社会が形作られている。</p><p><strong>雑踏と喧騒、欲望と活気。人々が思い思いに生きる街――それが金城である。</strong></p></div>
+<div class="archive-chapters"><section class="archive-chapter reveal" id="environment"><div class="archive-chapter-heading"><h2>気候・環境と街並み</h2></div><div class="archive-chapter-body"><p>限られた土地に建造物が幾重にも重なり、増改築を繰り返した街並みは巨大な迷宮のように入り組んでいる。</p>
+<p>狭い路地や階段、通路が縦横に張り巡らされ、場所によっては昼間でも日光がほとんど届かない。</p><p>頭上には配管や電線が走り、建物の隙間には看板が所狭しと掲げられる。大通りから一歩路地に入れば別の店や住居が並び、奥へ進むほど構造は複雑になる。</p><p>一見無秩序な街並みだが、住民たちは限られた空間に生活の場を築き、工夫しながら暮らしている。</p></div></section><section class="archive-chapter reveal" id="daily"><div class="archive-chapter-heading"><h2>娯楽・生活</h2></div><div class="archive-chapter-body"><p>街の至るところに酒場や飲食店、賭場や遊技場、興行を楽しめる施設が点在する。料理を囲む者、勝負事に熱中する者、夜通し酒を酌み交わす者が思い思いに時間を過ごしている。</p><p>特に食文化は金城を象徴する要素のひとつ。料理店の香りと客を呼び込む声が入り混じり、昼夜を問わず賑わう。</p>
+<p>他地域から訪れる旅人や商人、ハンターにとっても、仕事や旅の疲れを忘れられる場所だ。</p><p>一方で単なる歓楽街ではなく、賑やかな通りの隣には住民の日常がある。商いを営む者や家族と暮らす者など、街の中にはそれぞれの生活が続いている。</p></div></section><section class="archive-chapter reveal" id="xinlong"><div class="archive-chapter-heading"><h2>鑫龍会｜しんりゅうかい</h2></div><div class="archive-chapter-body"><p>金城を実質的に統治するマフィア組織。街の秩序に大きな影響力を持ち、その存在は住民にも広く知られている。</p><p>組織の頂点に立つのは《鑫 萱（シン・シュエン）》。公的な行政機関に代わり、鑫龍会の影響下で独自の秩序が形成されている。</p><p>裏社会を取り仕切る一方、その支配の下でも人々の商業活動や日常生活は続く。鑫龍会は、街の在り方そのものに深く関わる勢力である。</p><p><a class="plain-link" href="../characters/characters-index.html?person=xin">鑫 萱の人物記録</a></p></div></section><section class="archive-chapter reveal" id="restaurant"><div class="archive-chapter-heading"><h2>鑫龍飯店｜しんりゅうはんてん</h2></div><div class="archive-chapter-body"><p>金城に店を構える料理店。名物は<strong>麻婆豆腐と火鍋</strong>。金城の飲食文化を象徴する店のひとつである。</p><p>鑫龍会と関わりが深い店舗として知られるが、普段は住民や旅人、組織関係者が訪れる飲食店として営業している。</p>
+<p>食事や休憩だけでなく、待ち合わせや商談、情報交換、交流の場としても利用されている。</p><p>金城には鑫龍飯店以外にも数多くの料理店があり、それぞれが独自の味と文化を持ちながら街の賑わいを支えている。</p></div></section></div><section class="archive-chapter reveal region-relations" id="relations">
+<div class="archive-chapter-heading">
+<h2>他地域との関係</h2>
+</div>
+<div class="archive-chapter-body">
+<div class="archive-pair region-relation-grid">
+<div class="region-relation">
+<span class="micro">SECTOR-0 / 混沌の街</span>
+<h3>蒸気交通網による接続</h3>
+<p>SECTOR-0と蒸気交通網でつながる。危険な廃都市を往来するハンターや旅人が金城にも訪れる。</p>
+<a class="plain-link" href="region-sector0.html">SECTOR-0を見る</a>
+</div>
+<div class="region-relation">
+<span class="micro">VASTRA / 工業地帯</span>
+<h3>交通技術のつながり</h3>
+<p>蒸気機関車を利用した地域間の輸送と交易によってつながっている。</p>
+<a class="plain-link" href="region-vastra.html">VASTRAを見る</a>
+</div>
+<div class="region-relation">
+<span class="micro">BELLWORD / 統治の街</span>
+<h3>統一構想の対象</h3>
+<p>ベルワード教会は地域の統一を目指している。享楽と暮らしが交錯する金城の在り方は、教会の理念とは対照的である。</p>
+<a class="plain-link" href="region-bellword.html">BELLWORDを見る</a>
+</div>
+</div>
+</div>
+</section>
+<div class="archive-return"><a class="btn small" href="world-index.html?region=kinjo">← WORLDへ戻る</a></div>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

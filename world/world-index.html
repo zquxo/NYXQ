@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="NYXQの公式4地域：SECTOR-0、VASTRA、金城（キンジョウ）、BELLWORD。" name="description"/>
+<title>WORLD | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="WORLD | NYXQ"/>
+<meta property="og:description" content="NYXQの公式4地域：SECTOR-0、VASTRA、金城（キンジョウ）、BELLWORD。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/world/world-index.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="WORLD | NYXQ"/>
+<meta name="twitter:description" content="NYXQの公式4地域：SECTOR-0、VASTRA、金城（キンジョウ）、BELLWORD。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/world.css?v=85552bfcc83f" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+<!-- メモ：このページだけで使う処理。他のページでは読み込まない。 -->
+<script defer src="../assets/js/world-directory.js?v=b7779dc3b82a"></script>
+</head>
+<body class="" data-page="world">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>WORLD</h1>
+<p>旧文明の廃墟、荒野の産業、娯楽、統治。四つの地域を記録する。</p>
+</div>
+</div>
+</div>
+<div class="container world-main">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<span class="active">WORLD</span>
+</nav>
+</div>
+<div class="world-topline reveal ux-world-help">地域の概要・施設</div>
+<div class="layout-two">
+
+<aside aria-label="地域を選択" class="panel reveal" data-world-directory="">
+<div class="panel-label">地域を選ぶ</div>
+<div class="world-list">
+<!-- __REGION_LIST_START__ -->
+<a aria-label="SECTOR-0の概要を表示" class="world-item selected" aria-current="true" data-region="sector0" href="region-sector0.html"><span class="num">01</span><span class="world-item-main"><strong>SECTOR-0</strong><span class="world-item-sub"><span class="world-item-english">GREEN RUINS / </span><span class="world-item-kind">混沌の街</span></span></span><span class="world-arrow">›</span></a>
+<a aria-label="VASTRAの概要を表示" class="world-item" data-region="vastra" href="region-vastra.html"><span class="num">02</span><span class="world-item-main"><strong>VASTRA</strong><span class="world-item-sub"><span class="world-item-english">INDUSTRIAL REGION / </span><span class="world-item-kind">工業地帯</span></span></span><span class="world-arrow">›</span></a>
+<a aria-label="金城（キンジョウ）の概要を表示" class="world-item" data-region="kinjo" href="region-kinjo.html"><span class="num">03</span><span class="world-item-main"><strong>金城（キンジョウ）</strong><span class="world-item-sub"><span class="world-item-english">ENTERTAINMENT CITY / </span><span class="world-item-kind">娯楽の街</span></span></span><span class="world-arrow">›</span></a>
+<a aria-label="BELLWORDの概要を表示" class="world-item" data-region="bellword" href="region-bellword.html"><span class="num">04</span><span class="world-item-main"><strong>BELLWORD</strong><span class="world-item-sub"><span class="world-item-english">GOVERNED CITY / </span><span class="world-item-kind">統治の街</span></span></span><span class="world-arrow">›</span></a>
+<!-- __REGION_LIST_END__ -->
+</div>
+</aside>
+<section class="reveal">
+<!-- __REGION_PREVIEW_START__ -->
+<div class="world-cover old" data-world-preview="">
+<div class="world-cover-media"><img data-region-image="" src="../assets/images/old-city.webp?v=28e7a03a6d5e" alt="SECTOR-0の景観" decoding="async"/></div>
+<div class="world-cover-details">
+<div>
+<span class="eyebrow" data-region-index="">地域 01</span>
+<h2 data-region-name="">SECTOR-0</h2>
+<p data-region-desc="">緑とコンクリートが共存する静かな廃都市。Echo HunterとスカベンジャーがSHELTERを拠点に活動する。</p>
+</div>
+<a class="btn arrow" data-region-link="" href="region-sector0.html">地域の詳しい説明を見る</a>
+</div>
+</div>
+<div class="world-location-section" data-location-section=""><p class="ux-world-locations-label">この地域の場所・施設</p><div aria-label="選択した地域の施設一覧" class="world-subgrid" data-location-grid=""><a href="shelter.html"><span>PLACE 01 / SECTOR-0</span><strong>SHELTER</strong><em>OPEN ↗</em></a><a href="junk-yard-blues.html"><span>PLACE 02 / SECTOR-0</span><strong>JUNK YARD BLUES</strong><em>OPEN ↗</em></a></div></div>
+<!-- __REGION_PREVIEW_END__ -->
+<section aria-labelledby="city-transport-heading" class="world-distance">
+<h2 id="city-transport-heading">都市間交通</h2>
+<p>西暦2100年現在、SECTOR-0・VASTRA・金城の3地域は、蒸気機関を利用した交通網によって結ばれている。</p>
+<p>かつて分断されていた都市の間を、人々や物資を乗せた車両が行き交い、少しずつ交流が広がっている。</p>
+<p>特にVASTRAとSECTOR-0では交易が盛んになり、物資や資源の流通が人々の暮らしを支えている。</p>
+<p>一方、BELLWORDへの交通網の接続は確認されていない。</p>
+<p><strong>文明が失われた世界で、人々は再び街と街を結び始めている。</strong></p>
+</section>
+</section>
+</div>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

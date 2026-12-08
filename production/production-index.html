@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="NYXQ公式サイト。2100年、失われた文明の残骸を生きる人々の世界。" name="description"/>
+<title>PRODUCTION | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="PRODUCTION | NYXQ"/>
+<meta property="og:description" content="NYXQ公式サイト。2100年、失われた文明の残骸を生きる人々の世界。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/production/production-index.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="PRODUCTION | NYXQ"/>
+<meta name="twitter:description" content="NYXQ公式サイト。2100年、失われた文明の残骸を生きる人々の世界。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/production.css?v=fd9d3e3e9903" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+</head>
+<body class="" data-page="production">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<div class="page-intro production-page-intro">
+<div class="container">
+<div>
+<h1>PRODUCTION</h1>
+<p>公式アカウント・関連リンク</p>
+</div>
+</div>
+</div>
+<div class="container production-content">
+<div class="production-lead reveal">
+<div class="production-introduction">
+<p>NYXQは、NYXQproductionが制作する創作作品です。</p>
+<p>文明崩壊後の世界を生きる人々と、その裏側に残された量子監視AI《NYXQ》の謎を描きます。</p>
+</div>
+</div>
+<section class="production-policy reveal" id="activity">
+<h2>この世界を、一緒に創る。</h2>
+<p>世界の歴史と基本設定はNYXQproductionが制作・管理し、参加者はそれを共有しながら独自のキャラクターや物語を自由に創作できます。</p>
+<p>NYXQの世界を再現したVRChatワールドでの交流やロールプレイを中心に、イラストや小説など、さまざまな形で共通創作を楽しめる環境を目指します。</p>
+<h2>公式ストーリーと共通創作</h2>
+<p>テラテラを主人公とする公式ストーリーは、NYXQproduction制作の映像作品を通じて展開されます。</p>
+<p>テラテラはVRChatで出会ったり交流したりできるロールプレイキャラクターではなく、公式映像作品の登場人物です。</p>
+<p>公式映像作品と参加者の物語は、<strong>同じ世界観・歴史を共有しながら、それぞれ独立しています。</strong></p>
+<a class="plain-link" href="../create/creation-guidelines.html">共通創作規約</a>
+</section>
+<div aria-label="関連リンク一覧" class="production-links">
+
+<a aria-label="公式Xを新しいタブで開く" class="production-link reveal is-active" href="https://x.com/NYXQproduction" rel="noopener noreferrer" target="_blank"><span class="production-link-number">01 / OFFICIAL</span><div class="production-link-main"><span class="production-link-name">X <small>TWITTER</small></span><strong>公式X</strong></div><span class="production-link-state">OPEN ↗</span></a>
+<a aria-label="公式YouTubeを新しいタブで開く" class="production-link reveal is-active" href="https://www.youtube.com/channel/UCDUyaRLA5USlPuI5BUP_HJQ" rel="noopener noreferrer" target="_blank"><span class="production-link-number">02 / VIDEO</span><div class="production-link-main"><span class="production-link-name">YOUTUBE</span><strong>公式YouTube</strong></div><span class="production-link-state">OPEN ↗</span></a>
+<div class="production-link reveal is-unavailable"><span class="production-link-number">03 / COMMUNITY</span><div class="production-link-main"><span class="production-link-name">VRCHAT</span><strong>VRChatグループ</strong></div><span class="production-link-state">準備中</span></div>
+</div>
+<section class="production-credits reveal" aria-labelledby="production-credits-title">
+<div class="production-credits-heading">
+<span class="production-credits-label">NYXQproduction / TEAM</span>
+<h2 id="production-credits-title">CREDITS <span>制作クレジット</span></h2>
+</div>
+<dl class="production-credits-list">
+<div class="production-credits-row"><dt>代表</dt><dd>祷</dd></div>
+<div class="production-credits-row"><dt>脚本監修</dt><dd><span>られあ</span><span>祷</span></dd></div>
+<div class="production-credits-row"><dt>世界観監修</dt><dd><span>られあ</span><span>イカ</span><span>祷</span></dd></div>
+<div class="production-credits-row"><dt>美術監修</dt><dd>浮沈子</dd></div>
+<div class="production-credits-row"><dt>映像</dt><dd>戌田ぬい</dd></div>
+<div class="production-credits-row"><dt>モデリング</dt><dd>浮沈子</dd></div>
+</dl>
+</section>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

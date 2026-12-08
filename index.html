@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="NYXQは、文明崩壊後の世界に自分だけのキャラクターを生み出し、自由に物語を紡いでいく共通創作プロジェクトです。" name="description"/>
+<title>HOME | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="HOME | NYXQ"/>
+<meta property="og:description" content="NYXQは、文明崩壊後の世界に自分だけのキャラクターを生み出し、自由に物語を紡いでいく共通創作プロジェクトです。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/index.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="HOME | NYXQ"/>
+<meta name="twitter:description" content="NYXQは、文明崩壊後の世界に自分だけのキャラクターを生み出し、自由に物語を紡いでいく共通創作プロジェクトです。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link as="image" href="assets/images/nyxq-title-logo.webp?v=caf5d8a37396" rel="preload"/>
+<link as="image" href="assets/images/vastra.webp?v=e6ddbbce9935" rel="preload"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="assets/css/home.css?v=60bec493c5bf" rel="stylesheet"/>
+<script defer="" src="assets/js/main.js?v=e3ddde880322"></script>
+</head>
+<body class="page-home" data-page="home">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="index.html"><img alt="NYXQ" class="brand-logo" src="assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main" id="main" tabindex="-1">
+<section class="hero" id="arrival">
+<div aria-hidden="true" class="hero-bg"></div>
+<div class="hero-content">
+<h1 class="hero-title hero-logo-title"><img alt="NYXQ" class="hero-logo" src="assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></h1>
+<p class="hero-lead">ようこそ、終末のその後へ。<span class="home-hero-explain">終末世界に、自分だけの物語を。</span></p>
+<div class="home-hero-actions">
+<a class="btn arrow red" href="#about">NYXQについて知る</a>
+<a class="btn arrow" href="world/world-index.html">地域を探索する</a>
+</div>
+</div>
+</section>
+<section class="section home-about" id="about">
+<div class="container">
+<div class="home-about-heading reveal">
+<h2>NYXQとは</h2>
+</div>
+
+<div class="home-about-grid reveal">
+<div class="home-about-primary">
+<p>かつて栄えた都市は朽ち果て、今では崩れかけた建物だけが、過ぎ去った時代の面影を残している。</p>
+<p>草木に覆われた高層ビル、砂に埋もれた旧文明の遺産、夜の街に灯る無数のネオン。</p>
+<p class="home-about-declaration">文明は滅びた。<br/>けれど、世界から活気が失われたわけではない。</p>
+<p>廃墟に眠る未知の発見を求める者。荒野を駆け抜ける者。</p>
+<p>賑やかな街で商売を始める者。あるいは、気の合う仲間とくだらない話をしながら、今日という一日を楽しむ者。</p>
+<p>この世界には、数えきれないほどの生き方がある。</p>
+<p class="home-about-highlight"><strong>NYXQは、そんな終末世界に自分だけのキャラクターを生み出し、<br/>自由に物語を紡いでいく共通創作プロジェクトです。</strong></p>
+<p>まだ見ぬ土地への旅、危険な廃墟での冒険、街角での偶然の出会い。</p>
+<p>誰かと交わした小さな約束が、思いがけない冒険の始まりになるかもしれない。</p>
+<p>英雄になるのも、名もなき旅人として生きるのも、すべてはあなた次第。</p>
+<p class="home-about-highlight"><strong>滅びた世界には、まだ見ぬ物語が溢れている。</strong></p>
+<p class="home-about-closing">さあ、あなたはこの終末世界で、どんな人生を歩むだろうか。</p>
+<a class="plain-link" href="universe/universe-index.html">世界観の基本設定を読む</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section home-participation" id="get-started">
+<div class="container">
+<div class="section-head reveal"><div><h2>この世界でできること</h2><p class="home-section-lead">初めての方は、気になるところから自由に進めます。</p></div></div>
+<div class="home-path-grid reveal">
+<a class="home-path" href="world/world-index.html">
+<span class="home-step-no">STEP 01</span><h3>世界を知る</h3>
+<p>4つの地域と、そこで暮らす人々。</p><span class="plain-link">地域を探す</span>
+</a>
+<!-- メモ：初めての人は、いきなりシート作成ではなく制作ガイドへ進める。 -->
+<a class="home-path" href="create/guidelines.html">
+<span class="home-step-no">STEP 02</span><h3>キャラクターを作る</h3>
+<p>ガイドを読み、この世界のキャラクターを考える。</p><span class="plain-link">キャラクター制作ガイドを読む</span>
+</a>
+<a class="home-path" href="production/production-index.html#activity">
+<span class="home-step-no">STEP 03</span><h3>みんなと物語を紡ぐ</h3>
+<p>VRChatを中心とした共通創作に参加する。</p><span class="plain-link">共通創作について</span>
+</a>
+</div>
+
+</div>
+</section>
+
+<section class="section home-region-overview" id="regions">
+<div class="container">
+<div class="section-head reveal"><div><h2>4つの地域を歩く</h2><p class="home-section-lead">住みたい街、訪れてみたい場所を見つけてください。</p></div>
+<a class="plain-link" href="world/world-index.html">地域一覧を見る</a>
+</div>
+<!-- メモ：4地域カードの画像は各地域の詳細ページと共通。写真は assets/images/ の元画像を差し替える。カード専用画像は置かず、読み込みを軽くしている。 -->
+<div class="home-region-grid reveal">
+<a class="home-region" href="world/region-sector0.html"><img alt="" aria-hidden="true" class="home-region-art" decoding="async" loading="lazy" src="assets/images/old-city.webp?v=28e7a03a6d5e"/><span class="home-region-type">混沌の街</span><h3>SECTOR-0</h3><p>緑とコンクリートが共存する静かな廃都市。Echo Hunterやスカベンジャーが活動する。</p><span class="plain-link">この地域を見る</span></a>
+<a class="home-region" href="world/region-vastra.html"><img alt="" aria-hidden="true" class="home-region-art" decoding="async" loading="lazy" src="assets/images/vastra.webp?v=e6ddbbce9935"/><span class="home-region-type">工業地帯</span><h3>VASTRA</h3><p>工業技術と交易が支える、活気ある砂と鉄の荒野。</p><span class="plain-link">この地域を見る</span></a>
+<a class="home-region" href="world/region-kinjo.html"><img alt="" aria-hidden="true" class="home-region-art" decoding="async" loading="lazy" src="assets/images/outpost.webp?v=4bf04f493460"/><span class="home-region-type">娯楽の街</span><h3>金城（キンジョウ）</h3><p>建物と路地が複雑に入り組む歓楽都市。鑫龍会の影響下で人々の暮らしが続く。</p><span class="plain-link">この地域を見る</span></a>
+<a class="home-region" href="world/region-bellword.html"><img alt="" aria-hidden="true" class="home-region-art" decoding="async" loading="lazy" src="assets/images/bellword-silhouette.webp?v=c8c511c98376"/><span class="home-region-type">統治の街</span><h3>BELLWORD</h3><p>聖堂と鐘楼が残る、ベルワード教会の統治都市。救済と秩序が交差する。</p><span class="plain-link">この地域を見る</span></a>
+</div>
+</div>
+</section>
+
+<section class="section jyb-home-section">
+<div class="container"><a class="jyb-home-feature reveal" href="world/junk-yard-blues.html"><div class="jyb-home-left"><h2>JUNK YARD<br/>BLUES.</h2><p>緑とコンクリートが共存する廃都市SECTOR-0。旧工業地帯には、Hunterたちが立ち寄る屋外BAR「JUNK YARD BLUES」が残されている。</p><span class="plain-link">屋外BARを訪れる</span></div><div aria-label="暗い工業地帯のイメージ" class="jyb-home-photo" role="img"></div></a></div>
+</section><section class="section home-help">
+<div class="container">
+<div class="section-head reveal"><div><h2>困ったときは</h2></div></div>
+<div class="home-path-grid reveal">
+<a class="home-path" href="faq/faq-index.html"><h3>よくある質問</h3><p>設定や参加方法について、よくある疑問を探す。</p><span class="plain-link">FAQを見る</span></a>
+<a class="home-path" href="create/guidelines.html"><h3>キャラクター制作ガイド</h3><p>世界観に沿った人物・物語の作り方を確認する。</p><span class="plain-link">ガイドを読む</span></a>
+<a class="home-path" href="history/history-index.html"><h3>歴史を知る</h3><p>2090年のEcho Tempestと2100年の現在。</p><span class="plain-link">歴史を見る</span></a>
+</div>
+<div class="create-home-cta reveal">
+<div><p>この終末に、自分のキャラクターを。</p></div>
+<div class="create-home-links"><a href="create/character-maker.html">キャラクターシートを作成する ↗</a><a href="create/guidelines.html">キャラクター制作ガイド ↗</a></div>
+</div>
+</div>
+</section>
+</main>
+<section aria-hidden="true" aria-label="NYXQ 世界への入口" aria-modal="true" class="gate" id="entryGate" role="dialog">
+<div class="gate-room"></div>
+<div class="gate-frame"></div>
+<div class="gate-shutter"></div>
+<div class="gate-rail left"></div>
+<div class="gate-rail right"></div>
+<div class="gate-dust"></div>
+<div class="gate-message">
+<div class="gate-logo"><img alt="NYXQ" class="gate-logo-image" decoding="async" fetchpriority="high" src="assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></div>
+<p class="gate-caption">ようこそ、終末のその後へ。</p>
+<button class="gate-trigger" id="gateStart" type="button">シャッターを上げる</button>
+</div>
+</section>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="index.html"><img alt="NYXQ" class="foot-logo" src="assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="index.html">HOME</a>
+<a href="world/world-index.html">WORLD</a>
+<a href="characters/characters-index.html">CHARACTERS</a>
+<a href="universe/universe-index.html">UNIVERSE</a>
+<a href="history/history-index.html">HISTORY</a>
+<a href="create/character-maker.html">CREATE SHEET</a>
+<a href="create/guidelines.html">キャラクター制作ガイド</a>
+<a href="create/creation-guidelines.html">共通創作規約</a>
+<a href="faq/faq-index.html">FAQ</a>
+<a href="production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>

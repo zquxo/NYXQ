@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#030303" name="theme-color"/>
+<meta content="NYXQの世界観。2100年、Echo Tempest、量子監視AI NYXQ、Echo・NYXITE、種族と機械技術。" name="description"/>
+<title>UNIVERSE | NYXQ</title>
+<!-- NYXQ official logo / Social preview: replace YOUR-DOMAIN.example after deployment. -->
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png?v=416291fb291c"/>
+<link rel="icon" href="../assets/images/favicon.ico?v=4c2151d85686" sizes="any"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png?v=6adc43c511a9"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="NYXQ"/>
+<meta property="og:locale" content="ja_JP"/>
+<meta property="og:title" content="UNIVERSE | NYXQ"/>
+<meta property="og:description" content="NYXQの世界観。2100年、Echo Tempest、量子監視AI NYXQ、Echo・NYXITE、種族と機械技術。"/>
+<meta property="og:url" content="https://YOUR-DOMAIN.example/universe/universe-index.html"/>
+<meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="NYXQ公式ロゴ"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="UNIVERSE | NYXQ"/>
+<meta name="twitter:description" content="NYXQの世界観。2100年、Echo Tempest、量子監視AI NYXQ、Echo・NYXITE、種族と機械技術。"/>
+<meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/nyxq-og.jpg"/>
+<script>try{if(sessionStorage.getItem('nyxq-route-transition')==='1'){document.documentElement.classList.add('route-arrival');setTimeout(()=>{if(document.documentElement.classList.contains('route-arrival')){document.documentElement.classList.remove('route-arrival');if(!document.documentElement.classList.contains('route-leaving'))try{sessionStorage.removeItem('nyxq-route-transition')}catch(e){}}},1500)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="../assets/css/style.css?v=f086a79d9341" rel="stylesheet"/>
+<link href="../assets/css/universe.css?v=7511bfeadb01" rel="stylesheet"/>
+<script defer="" src="../assets/js/main.js?v=e3ddde880322"></script>
+<script defer src="../assets/js/search-utils.js?v=4b5ec4a986d2"></script>
+<script defer src="../assets/js/encyclopedia.js?v=5c86472d39ea"></script>
+</head>
+<body class="" data-page="universe">
+<div aria-hidden="true" class="page-veil"></div>
+<canvas aria-hidden="true" id="dust"></canvas>
+<div aria-hidden="true" id="light-wash"></div>
+
+<header class="site-head">
+<!-- メモ：キーボード操作時だけ表示する本文へのリンク。 -->
+<a class="skip-link" href="#main">本文へ移動</a>
+<div class="head-inner">
+<a aria-label="NYXQ ホームへ" class="brand" href="../index.html"><img alt="NYXQ" class="brand-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<nav aria-label="メインメニュー" class="head-nav" id="primaryNav">
+<a aria-label="ホームへ戻る" data-nav="home" href="../index.html" title="ホームへ戻る">HOME</a>
+
+<div class="nav-group" data-nav-group="story-world">
+<button aria-controls="navStoryWorld" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">舞台・人物</button>
+<div class="nav-dropdown" hidden="" id="navStoryWorld">
+<a data-nav="world" href="../world/world-index.html"><span>舞台・地域を見る</span><small>WORLD</small></a>
+<a data-nav="characters" href="../characters/characters-index.html"><span>登場人物を見る</span><small>CHARACTERS</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="universe">
+<button aria-controls="navWorldData" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">世界設定</button>
+<div class="nav-dropdown" hidden="" id="navWorldData">
+<a data-nav="universe" href="../universe/universe-index.html"><span>世界設定を読む</span><small>UNIVERSE</small></a>
+<a data-nav="history" href="../history/history-index.html"><span>歴史を読む</span><small>HISTORY</small></a>
+<a data-nav="codex" href="../universe/universe-index.html#encyclopedia"><span>図鑑を見る</span><small>ENCYCLOPEDIA</small></a>
+</div>
+</div>
+
+<div class="nav-group" data-nav-group="create">
+<button aria-controls="navCharacterSheet" aria-expanded="false" aria-haspopup="true" class="nav-group-toggle" data-nav-toggle="" type="button">共通創作</button>
+<div class="nav-dropdown" hidden="" id="navCharacterSheet">
+<!-- メモ：制作方法と参加規約は別ページ。キャラ作成は「制作ガイド」から進める。 -->
+<a data-nav="guide" href="../create/guidelines.html"><span>キャラクター制作ガイド</span><small>人物の設定・制作ルール</small></a>
+<a data-nav="creation-guide" href="../create/creation-guidelines.html"><span>共通創作規約</span><small>参加時のルールを確認</small></a>
+<a data-nav="create" href="../create/character-maker.html"><span>シート作成</span><small>キャラクターシートを作成</small></a>
+</div>
+</div>
+<a aria-label="よくある質問を調べる" data-nav="faq" href="../faq/faq-index.html" title="よくある質問を調べる">FAQ</a>
+<a aria-label="制作団体と公式リンクを見る" data-nav="production" href="../production/production-index.html" title="制作団体と公式リンクを見る">PRODUCTION</a>
+</nav>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="メニューを開く" class="head-menu" data-menu="" type="button">☰</button>
+<a class="fallback-menu" href="#footer-nav">メニュー ↓</a>
+</div>
+</header>
+
+<!-- メモ：このページの本文はここから。ヘッダーとフッターは全ページ共通のデザイン。 -->
+<main class="main centered-story-page" id="main" tabindex="-1">
+<div class="page-intro">
+<div class="container">
+<div>
+<h1>UNIVERSE</h1>
+<p>文明の残骸に、まだ人間の生活がある。</p>
+</div>
+</div>
+</div>
+<!-- メモ：世界設定は画像なし。番号と文章を中央に揃えて見せる。 -->
+<div class="container story-container is-centered-story">
+<div class="subnav">
+<nav aria-label="現在位置" class="breadcrumb">
+<a href="../index.html">HOME</a>
+<span class="sep">/</span>
+<span class="active">UNIVERSE</span>
+</nav>
+</div>
+<p class="copy-lead reveal">西暦2100年。人類は、かつての文明を失っていた。<br/>しかし世界は終わらない。残された施設を使う者、廃材で暮らす者。<br/>人々はそれぞれの土地で、自分たちの生活を続けている。</p>
+<section class="chapter reveal">
+<div class="chapter-side">01</div>
+<div class="chapter-text">
+<h2>文明崩壊とその後</h2>
+<p>2055年、人類の未来を予測する量子監視AI《NYXQ》の開発が始まった。</p>
+<p>2066年には観測網の異常と運用停止を契機に、技術や管理権限を巡る紛争が激化。長引く戦争で国家の統治力は衰退していった。</p><p>2090年、NYXQ由来の予測技術を利用した生物研究施設を発端に、未知の病原体によるパンデミックが発生。</p>
+<p>世界各地で生物の異常変異が確認され、後に《Echo》と呼ばれる変異生物が現れた。</p><p>この一連の災害《Echo Tempest》によって社会基盤は壊滅的な被害を受け、国家の統治機構も崩壊した。災害の全容はいまも解明されていない。</p><p>それから10年。人々は廃墟や各地の集落で、それぞれの生活を続けている。</p></div>
+</section>
+<section class="chapter reveal">
+<div class="chapter-side">02</div>
+<div class="chapter-text">
+<h2>統一された国家のない世界</h2>
+<p>社会の共通法や中央行政は存在せず、各地の居住区には独自の生活文化、自治組織や有力者がいる。交易や移動は可能でも、地域間の距離や安全性によって準備が必要になる。</p>
+<p>舞台は、現実の地球に準じた自然環境を持つ架空の大陸。都市、荒野、乾燥地帯、廃墟、集落などが広がっている。</p>
+<a class="plain-link" href="../world/world-index.html">公式地域を見る</a>
+</div>
+</section>
+<section class="chapter reveal">
+<div class="chapter-side">03</div>
+<div class="chapter-text">
+<h2>科学・技術と生物</h2>
+<p>一般的な生活や産業技術は現代に近く、AIや自律機械の分野では、やや高度な技術が存在する。</p>
+<p>もっとも、新品の機械が簡単に手に入る時代ではない。旧文明の遺産を修理し、叩き、時には祈りながら使い続ける人々も多い。</p>
+<p>この世界に<strong>魔法は存在しない</strong>。特殊な身体能力や改造装備には、生物学や旧文明の技術など、世界観に沿った理屈が必要になる。</p>
+<p>世界には人間（HUMAN）と亜人（DEMIHUMAN）が存在する。亜人には自然起源と人工起源の系統があり、人間だけが文明の担い手というわけではない。</p>
+<p>ドローンや小型ロボット、改造人間、義手・義足などの身体補助機器も存在する。</p>
+<p>ただし、全身が機械で構成された完全自律型アンドロイドは、少なくとも現時点では確認されていない。</p>
+<a class="plain-link" href="species.html">種族設定を詳しく読む</a>
+</div>
+</section>
+<section class="chapter reveal">
+<div class="chapter-side">04</div>
+<div class="chapter-text"><h2>量子監視AI《NYXQ》</h2><p>かつて社会情勢や戦争、大規模災害などの未来を予測するために開発された量子監視AI《NYXQ》。2066年、観測網の異常で世界規模の通信障害が発生し、運用が停止された。</p><p>停止後も予測データと技術は研究機関に残され、生物研究を含む各分野に応用され続けた。</p>
+<p>2090年の《Echo Tempest》との関係は知られているものの、災害の全容は現在も解明されていない。</p><a class="plain-link" href="../history/history-index.html">世界の歴史を見る</a></div>
+</section>
+<section class="chapter reveal">
+<div class="chapter-side">05</div>
+<div class="chapter-text">
+<h2>NYXQ世界オリジナルの要素</h2>
+<p>SECTOR-0やHunterの活動と深く関わる、NYXQ世界独自の要素をまとめた記録。</p>
+<a class="plain-link" href="#encyclopedia">図鑑を開く</a>
+<p><a class="plain-link" href="echo-nyxite.html">Echo / NYXITE の記録を読む</a></p>
+</div>
+</section>
+</div>
+
+
+<!-- メモ：図鑑は索引と本文に分ける。本文をHTMLに置くのでJSがなくても全記録を読める。 -->
+<section class="codex-section" id="encyclopedia" aria-labelledby="encyclopedia-title" data-codex>
+  <div class="container">
+    <header class="codex-heading">
+      <div><p class="micro">ENCYCLOPEDIA</p><h2 id="encyclopedia-title">図鑑</h2></div>
+      <p class="codex-intro">旧文明の技術から街の食べ物まで。</p>
+    </header>
+    <div class="codex-controls">
+      <div class="codex-filters" role="group" aria-label="記録の分類">
+        <button type="button" data-codex-filter="all" aria-pressed="true" class="is-current">すべて</button>
+        <button type="button" data-codex-filter="technology" aria-pressed="false">技術</button>
+        <button type="button" data-codex-filter="resource" aria-pressed="false">資源</button>
+        <button type="button" data-codex-filter="creature" aria-pressed="false">生物</button>
+        <button type="button" data-codex-filter="event" aria-pressed="false">災害</button>
+        <button type="button" data-codex-filter="food" aria-pressed="false">食べ物</button>
+      </div>
+      <div class="codex-search-wrap">
+        <label for="codexSearch">図鑑内を検索</label>
+        <div class="codex-search-field">
+          <input type="search" id="codexSearch" placeholder="名称・キーワード" autocomplete="off" />
+          <button type="button" class="search-clear" data-search-clear aria-label="検索を解除" hidden>×</button>
+        </div>
+      </div>
+    </div>
+    <div class="codex-layout">
+      <div class="codex-index" id="codexIndex">
+        <div class="codex-index-header"><h3>索引</h3><span data-codex-count role="status">06 件</span></div>
+        <div class="codex-entry-list" data-codex-list>
+          <button class="codex-entry" type="button" data-codex-id="nyxq" data-codex-category="technology" data-codex-search="NYXQ 量子監視AI 旧文明の技術 かつて、人類の未来を予測していたもの。 Echo Tempest / 旧文明の記録 AI 監視 量子 観測網 紛争 予測 2055年 2066年 社会情勢・災害などの予測 運用停止" aria-pressed="false" aria-controls="codex-record-nyxq">
+            <span class="codex-entry-number">01</span>
+            <span class="codex-entry-copy"><span class="codex-entry-category">旧文明の技術</span><span class="codex-entry-title">NYXQ</span><span class="codex-entry-sub">量子監視AI</span></span>
+            <span class="codex-entry-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="codex-entry" type="button" data-codex-id="nyxite" data-codex-category="resource" data-codex-search="NYXITE ニクサイト / 希少結晶 希少資源 倒した相手が、必ずしも落としてくれるわけじゃない。 Echo / SECTOR-0 / VASTRA NYXTE ニクサイト クリスタル 結晶 ドロップ 資源 特殊な生体結晶 Echoの討伐後にまれに採取 希少交易品 研究段階" aria-pressed="false" aria-controls="codex-record-nyxite">
+            <span class="codex-entry-number">02</span>
+            <span class="codex-entry-copy"><span class="codex-entry-category">希少資源</span><span class="codex-entry-title">NYXITE</span><span class="codex-entry-sub">ニクサイト / 希少結晶</span></span>
+            <span class="codex-entry-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="codex-entry" type="button" data-codex-id="echo" data-codex-category="creature" data-codex-search="Echo エコー / 異常変異生物 変異生物 静かな廃墟で、最も遭遇したくないもの。 NYXITE / Echo Tempest / Hunter 異常変異生物 狩猟 ハンター 危険 異常変異生物 2090年以降 SECTOR-0など 詳細不明" aria-pressed="false" aria-controls="codex-record-echo">
+            <span class="codex-entry-number">03</span>
+            <span class="codex-entry-copy"><span class="codex-entry-category">変異生物</span><span class="codex-entry-title">Echo</span><span class="codex-entry-sub">エコー / 異常変異生物</span></span>
+            <span class="codex-entry-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="codex-entry" type="button" data-codex-id="echo-tempest" data-codex-category="event" data-codex-search="Echo Tempest エコー・テンペスト / 大災害 災害記録 世界が変わった、2090年。 NYXQ / Echo / 2100年 2090 災害 病原体 感染 パンデミック 衰退 2090年 生物研究施設 パンデミック・社会基盤の崩壊 発生から10年" aria-pressed="false" aria-controls="codex-record-echo-tempest">
+            <span class="codex-entry-number">04</span>
+            <span class="codex-entry-copy"><span class="codex-entry-category">災害記録</span><span class="codex-entry-title">Echo Tempest</span><span class="codex-entry-sub">エコー・テンペスト / 大災害</span></span>
+            <span class="codex-entry-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="codex-entry" type="button" data-codex-id="taco" data-codex-category="food" data-codex-search="イノシシ肉タコス RUST JUNCTION / 売店の食べ物 食べ物 荒野を歩いたあとには、こういうものが食べたい。 RUST JUNCTION / レイゼル / VASTRA いのしし 肉 タコス 食事 RJ レイゼル 売店 食べ物 RUST JUNCTIONの売店 イノシシ肉 レイゼル" aria-pressed="false" aria-controls="codex-record-taco">
+            <span class="codex-entry-number">05</span>
+            <span class="codex-entry-copy"><span class="codex-entry-category">食べ物</span><span class="codex-entry-title">イノシシ肉タコス</span><span class="codex-entry-sub">RUST JUNCTION / 売店の食べ物</span></span>
+            <span class="codex-entry-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="codex-entry" type="button" data-codex-id="chili" data-codex-category="food" data-codex-search="RJチリビーンズ RUST JUNCTION / チリビーンズ 食べ物 錆びた街の熱気に、よく似合う一皿。 RUST JUNCTION / リベット / VASTRA ビーンズ 豆 辛い 料理 チリ RJ リベット 食事 食べ物 RUST JUNCTION チリビーンズ リベット" aria-pressed="false" aria-controls="codex-record-chili">
+            <span class="codex-entry-number">06</span>
+            <span class="codex-entry-copy"><span class="codex-entry-category">食べ物</span><span class="codex-entry-title">RJチリビーンズ</span><span class="codex-entry-sub">RUST JUNCTION / チリビーンズ</span></span>
+            <span class="codex-entry-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+        <div class="codex-empty" data-codex-empty hidden><p>該当する項目がありません。</p><button class="search-reset" type="button" data-codex-reset>絞り込みを解除</button></div>
+      </div>
+      <div class="codex-detail" id="codexDetail">
+        <div data-codex-content>
+          <article class="codex-record" id="codex-record-nyxq" data-codex-record="nyxq" aria-labelledby="codex-title-nyxq">
+            <header class="codex-record-header">
+              <div class="codex-record-heading">
+                <p class="codex-record-meta"><span>NO. 01</span><span>旧文明の技術</span></p>
+                <h3 id="codex-title-nyxq" tabindex="-1">NYXQ</h3>
+                <p class="codex-record-subtitle">量子監視AI</p>
+              </div>
+              <img class="codex-record-image" src="../assets/images/codex/nyxq.svg?v=bd7090d61946" alt="" width="112" height="112" loading="lazy" decoding="async" />
+            </header>
+            <p class="codex-record-lead">かつて、人類の未来を予測していたもの。</p>
+            <dl class="codex-facts">
+              <div class="codex-fact"><dt>開発開始</dt><dd>2055年</dd></div>
+              <div class="codex-fact"><dt>運用停止</dt><dd>2066年</dd></div>
+              <div class="codex-fact"><dt>主な目的</dt><dd>社会情勢・災害などの予測</dd></div>
+              <div class="codex-fact"><dt>現在</dt><dd>運用停止</dd></div>
+            </dl>
+            <div class="codex-description">
+              <h4>概要</h4>
+              <p>2055年、国連の人類監視計画によって開発が始まった量子監視AI。社会情勢、戦争、大規模災害などの未来予測を目的としていた。</p>
+              <p>2066年の観測網異常を機に運用が停止されたが、その予測データと技術を巡る対立は後のNYXQ紛争へつながった。停止後も技術の一部は研究機関で利用され続けていた。</p>
+            </div>
+            <blockquote class="codex-flavor">「未来を知ろうとした文明は、その未来を見届けられなかった。」</blockquote>
+            <p class="codex-related"><span>関連する記録</span>Echo Tempest / 旧文明の記録</p>
+          </article>
+          <article class="codex-record" id="codex-record-nyxite" data-codex-record="nyxite" aria-labelledby="codex-title-nyxite">
+            <header class="codex-record-header">
+              <div class="codex-record-heading">
+                <p class="codex-record-meta"><span>NO. 02</span><span>希少資源</span></p>
+                <h3 id="codex-title-nyxite" tabindex="-1">NYXITE</h3>
+                <p class="codex-record-subtitle">ニクサイト / 希少結晶</p>
+              </div>
+              <img class="codex-record-image" src="../assets/images/codex/nyxite.svg?v=5b281fd347a9" alt="" width="112" height="112" loading="lazy" decoding="async" />
+            </header>
+            <p class="codex-record-lead">倒した相手が、必ずしも落としてくれるわけじゃない。</p>
+            <dl class="codex-facts">
+              <div class="codex-fact"><dt>分類</dt><dd>特殊な生体結晶</dd></div>
+              <div class="codex-fact"><dt>入手経路</dt><dd>Echoの討伐後にまれに採取</dd></div>
+              <div class="codex-fact"><dt>主な用途</dt><dd>希少交易品</dd></div>
+              <div class="codex-fact"><dt>電力利用</dt><dd>研究段階</dd></div>
+            </dl>
+            <div class="codex-description">
+              <h4>概要</h4>
+              <p>Echoの体内からまれに採取される、特殊な生体結晶。すべてのEchoから得られるわけではなく、希少な資源として扱われている。</p>
+              <p>SECTOR-0とVASTRAの交易品のひとつ。大きなエネルギーを秘めていると考えられるが、安定した電力への転用はまだ研究段階にある。</p>
+            </div>
+            <blockquote class="codex-flavor">「危険な廃都市を歩く理由が、こんな小さな結晶ひとつに詰まっている。」</blockquote>
+            <p class="codex-related"><span>関連する記録</span>Echo / SECTOR-0 / VASTRA</p>
+          </article>
+          <article class="codex-record" id="codex-record-echo" data-codex-record="echo" aria-labelledby="codex-title-echo">
+            <header class="codex-record-header">
+              <div class="codex-record-heading">
+                <p class="codex-record-meta"><span>NO. 03</span><span>変異生物</span></p>
+                <h3 id="codex-title-echo" tabindex="-1">Echo</h3>
+                <p class="codex-record-subtitle">エコー / 異常変異生物</p>
+              </div>
+              <img class="codex-record-image" src="../assets/images/codex/echo.svg?v=df877dd882d2" alt="" width="112" height="112" loading="lazy" decoding="async" />
+            </header>
+            <p class="codex-record-lead">静かな廃墟で、最も遭遇したくないもの。</p>
+            <dl class="codex-facts">
+              <div class="codex-fact"><dt>分類</dt><dd>異常変異生物</dd></div>
+              <div class="codex-fact"><dt>出現</dt><dd>2090年以降</dd></div>
+              <div class="codex-fact"><dt>主な目撃域</dt><dd>SECTOR-0など</dd></div>
+              <div class="codex-fact"><dt>確認状況</dt><dd>詳細不明</dd></div>
+            </dl>
+            <div class="codex-description">
+              <h4>概要</h4>
+              <p>2090年のパンデミック以降、世界各地で確認されるようになった異常変異生物の総称。個体によって外見や性質が大きく異なる。</p>
+              <p>SECTOR-0では特に多く生息しており、エコーハンターによる討伐対象になっている。討伐した個体から、ごくまれにNYXITEが採取される。</p>
+            </div>
+            <blockquote class="codex-flavor">「美しい景色の向こうで、草木以外の何かが動いた。」</blockquote>
+            <p class="codex-related"><span>関連する記録</span>NYXITE / Echo Tempest / Hunter</p>
+          </article>
+          <article class="codex-record" id="codex-record-echo-tempest" data-codex-record="echo-tempest" aria-labelledby="codex-title-echo-tempest">
+            <header class="codex-record-header">
+              <div class="codex-record-heading">
+                <p class="codex-record-meta"><span>NO. 04</span><span>災害記録</span></p>
+                <h3 id="codex-title-echo-tempest" tabindex="-1">Echo Tempest</h3>
+                <p class="codex-record-subtitle">エコー・テンペスト / 大災害</p>
+              </div>
+              <img class="codex-record-image" src="../assets/images/codex/echo-tempest.svg?v=74920e1cc3f6" alt="" width="112" height="112" loading="lazy" decoding="async" />
+            </header>
+            <p class="codex-record-lead">世界が変わった、2090年。</p>
+            <dl class="codex-facts">
+              <div class="codex-fact"><dt>発生年</dt><dd>2090年</dd></div>
+              <div class="codex-fact"><dt>発端</dt><dd>生物研究施設</dd></div>
+              <div class="codex-fact"><dt>主な被害</dt><dd>パンデミック・社会基盤の崩壊</dd></div>
+              <div class="codex-fact"><dt>現在</dt><dd>発生から10年</dd></div>
+            </dl>
+            <div class="codex-description">
+              <h4>概要</h4>
+              <p>NYXQ由来の予測技術を利用した生物研究施設を発端に、未知の病原体によるパンデミックが発生。</p>
+<p>感染拡大とともに生物の異常変異が世界各地で確認された。</p>
+              <p>交通・物流・医療などの社会基盤が壊滅的な被害を受け、国家の統治機構も崩壊。その全容はいまだ解明されていない。</p>
+            </div>
+            <blockquote class="codex-flavor">「終わったのは文明であって、そこで暮らす人々の物語ではない。」</blockquote>
+            <p class="codex-related"><span>関連する記録</span>NYXQ / Echo / 2100年</p>
+          </article>
+          <article class="codex-record" id="codex-record-taco" data-codex-record="taco" aria-labelledby="codex-title-taco">
+            <header class="codex-record-header">
+              <div class="codex-record-heading">
+                <p class="codex-record-meta"><span>NO. 05</span><span>食べ物</span></p>
+                <h3 id="codex-title-taco" tabindex="-1">イノシシ肉タコス</h3>
+                <p class="codex-record-subtitle">RUST JUNCTION / 売店の食べ物</p>
+              </div>
+              <img class="codex-record-image" src="../assets/images/codex/taco.svg?v=aa9dcfb74384" alt="" width="112" height="112" loading="lazy" decoding="async" />
+            </header>
+            <p class="codex-record-lead">荒野を歩いたあとには、こういうものが食べたい。</p>
+            <dl class="codex-facts">
+              <div class="codex-fact"><dt>分類</dt><dd>食べ物</dd></div>
+              <div class="codex-fact"><dt>販売場所</dt><dd>RUST JUNCTIONの売店</dd></div>
+              <div class="codex-fact"><dt>素材</dt><dd>イノシシ肉</dd></div>
+              <div class="codex-fact"><dt>好きな人物</dt><dd>レイゼル</dd></div>
+            </dl>
+            <div class="codex-description">
+              <h4>概要</h4>
+              <p>VASTRAの街「RUST JUNCTION」の売店で販売されている、イノシシ肉を使ったタコス。</p>
+              <p>SECTOR-0を拠点に活動するEcho Hunter、レイゼルの好物。VASTRAへ遊びに来たときの楽しみのひとつになっている。</p>
+            </div>
+            <blockquote class="codex-flavor">「命懸けの仕事のあと、食べたいものがある。それだけで帰り道が少し楽しくなる。」</blockquote>
+            <p class="codex-related"><span>関連する記録</span>RUST JUNCTION / レイゼル / VASTRA</p>
+          </article>
+          <article class="codex-record" id="codex-record-chili" data-codex-record="chili" aria-labelledby="codex-title-chili">
+            <header class="codex-record-header">
+              <div class="codex-record-heading">
+                <p class="codex-record-meta"><span>NO. 06</span><span>食べ物</span></p>
+                <h3 id="codex-title-chili" tabindex="-1">RJチリビーンズ</h3>
+                <p class="codex-record-subtitle">RUST JUNCTION / チリビーンズ</p>
+              </div>
+              <img class="codex-record-image" src="../assets/images/codex/chili.svg?v=769f6ddb613c" alt="" width="112" height="112" loading="lazy" decoding="async" />
+            </header>
+            <p class="codex-record-lead">錆びた街の熱気に、よく似合う一皿。</p>
+            <dl class="codex-facts">
+              <div class="codex-fact"><dt>分類</dt><dd>食べ物</dd></div>
+              <div class="codex-fact"><dt>名前の由来</dt><dd>RUST JUNCTION</dd></div>
+              <div class="codex-fact"><dt>料理</dt><dd>チリビーンズ</dd></div>
+              <div class="codex-fact"><dt>ゆかりの人物</dt><dd>リベット</dd></div>
+            </dl>
+            <div class="codex-description">
+              <h4>概要</h4>
+              <p>RUST JUNCTIONの名を冠したチリビーンズ。荒野の暮らしと工業地帯の空気を感じさせる、豆を使った料理。</p>
+              <p>チリビーンズはRUST JUNCTION代表のリベットの好物としても知られている。料理が苦手な彼女にとって、食べる側で楽しめる一皿かもしれない。</p>
+            </div>
+            <blockquote class="codex-flavor">「火花の散る工房のそばにも、温かい食事の時間はある。」</blockquote>
+            <p class="codex-related"><span>関連する記録</span>RUST JUNCTION / リベット / VASTRA</p>
+          </article>
+        </div>
+        <p class="codex-no-selection" data-codex-no-selection hidden>検索語または分類を変更してください。</p>
+        <div class="codex-detail-actions">
+          <button type="button" data-codex-prev>← 前の項目</button>
+          <button type="button" data-codex-back>索引へ戻る ↑</button>
+          <button type="button" data-codex-next>次の項目 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+<div class="foot-inner">
+<div>
+<a class="foot-brand" href="../index.html"><img alt="NYXQ" class="foot-logo" src="../assets/images/nyxq-title-logo.webp?v=caf5d8a37396"/></a>
+<p class="foot-copy" style="margin-top:14px">© NYXQ PROJECT</p>
+</div>
+<div>
+<nav aria-label="フッターメニュー" class="foot-nav" id="footer-nav">
+<a href="../index.html">HOME</a>
+<a href="../world/world-index.html">WORLD</a>
+<a href="../characters/characters-index.html">CHARACTERS</a>
+<a href="../universe/universe-index.html">UNIVERSE</a>
+<a href="../history/history-index.html">HISTORY</a>
+<a href="../create/character-maker.html">CREATE SHEET</a>
+<a href="../create/guidelines.html">キャラクター制作ガイド</a>
+<a href="../create/creation-guidelines.html">共通創作規約</a>
+<a href="../faq/faq-index.html">FAQ</a>
+<a href="../production/production-index.html">PRODUCTION</a>
+</nav>
+<button class="replay-entry" data-home="../index.html" data-replay-gate="" type="button">↺ シャッター演出をもう一度見る</button>
+</div>
+</div>
+</footer>
+</body>
+</html>
